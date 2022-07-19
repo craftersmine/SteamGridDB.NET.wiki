@@ -50,4 +50,36 @@ All of these methods have optional parameters for applying filters. For addition
 
 ## Uploading SteamGridDB items
 > While SteamGridDB API support uploading items, to upload items with your name, you should use your account API key.
-To upload items to SteamGridDB, use `UploadGridAsync()` or `UploadGridFromFileAsync()` methods. If you want to upload something else, instead of Grids, refer to method naming [here
+
+To upload items to SteamGridDB, use `UploadGridAsync()` or `UploadGridFromFileAsync()` methods. If you want to upload something else, instead of Grids, refer to method naming [here](#if-you-want-to-get-something-else-instead-of-grids-use)
+
+`UploadGridAsync()` method expects two required parameters, `integer` for SteamGridDB game ID, and `Stream` of image data. It also have optional parameter that specifies style of the uploading item. However, methods `UploadLogoAsync()` and `UploadIconAsync()` and their counterparts that requires filepath does not have style parameter.
+
+These methods return `true` if item was uploaded and `false` or throws an exception when failed.
+
+These methods also only accept SteamGridDB Game ID's
+
+`UploadGridFromFileAsync()` method works just as methods above, but instead of `Stream`, it requires string with full path to image file
+```csharp
+bool success = sgdb.UploadGridAsync(int gameId, Stream data);
+bool success = sgdb.UploadGridFromFileAsync(int gameId, string filePath);
+```
+
+To see what filetypes certain method accept, please refer to XML method documentations
+
+## Removing items from SteamGridDB
+> You can only remove items that owned by the user whos API key used due to SteamGridDB API implementation
+
+To remove items from SteamGridDB, use `DeleteGridsAsync()` or `DeleteGridAsync()` methods, the difference between these two is only that first accepts multiple item ID's, when second only accepts one item ID. You can get item ID by requesting specific items using [get methods](#getting-steamgriddb-items). To remove something else, instead of Grids, please refer to method naming [here](#if-you-want-to-get-something-else-instead-of-grids-use).
+
+These methods return `true` if item was deleted and `false` or throws an exception when failed.
+```csharp
+bool success = sgdb.DeleteGridsAsync(params int[] itemIds);
+bool success = sgdb.DeleteGridAsync(int itemId);
+```
+
+## SteamGridDB Search
+You can perform search using `SearchForGamesAsync()` method. This method accept one string with search term and returns `SteamGridDbGame` array. SteamGridDB API automatically resolve any games that contains substrings in names from search term.
+```csharp
+SteamGridDbGame[]? games = sgdb.SearchForGamesAsync(string searchTerm);
+```
