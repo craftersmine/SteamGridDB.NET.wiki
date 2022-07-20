@@ -46,7 +46,7 @@ GetHeroesByPlatformGameIdAsync(SteamGridDbGamePlatform platform, int platformGam
 GetLogosByPlatformGameIdAsync(...);  // same as above, but for Logos
 GetIconsByPlatformGameIdAsync(...);  // same as above, but for Icons
 ```
-All of these methods have optional parameters for applying filters. For additional information, please refer XML documentation of methods.
+All of these methods have optional parameters for applying filters. For additional information, please refer [[XML documentation|Library-XML-Documentation]] of methods.
 
 ## Uploading SteamGridDB items
 > While SteamGridDB API support uploading items, to upload items with your name, you should use your account API key.
@@ -65,7 +65,7 @@ bool success = sgdb.UploadGridAsync(int gameId, Stream data);
 bool success = sgdb.UploadGridFromFileAsync(int gameId, string filePath);
 ```
 
-To see what filetypes certain method accept, please refer to XML method documentations
+To see what filetypes certain method accept, please refer to [[XML documentation|Library-XML-Documentation]]
 
 ## Removing items from SteamGridDB
 > You can only remove items that owned by the user whos API key used due to SteamGridDB API implementation
