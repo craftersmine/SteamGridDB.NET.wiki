@@ -752,7 +752,7 @@ Uploads image from file as <a href="#steamgriddbhero">SteamGridDbHero</a> to Ste
 
 *Exceptions.InvalidMimeTypeException:* When data in stream doesn't represent correct MIME type
 
-### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadIconAsync(gameId, imageStream)
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadIconAsync(gameId, imageStream, style)
 
 Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="#steamgriddbicon">SteamGridDbIcon</a> to SteamGridDB
 
@@ -760,6 +760,7 @@ Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="
 | ---- | ----------- |
 | gameId | *System.Int32*<br>SteamGridDB Game ID |
 | imageStream | *System.IO.Stream*<br><a href="#system.io.stream">System.IO.Stream</a> of data, that represents an image. Must contain data following MIME types: image/png, image/vnd.microsoft.icon (.ico file) |
+| style | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Style of Icon image for filters |
 
 #### Returns
 
@@ -787,6 +788,7 @@ Uploads image from file as <a href="#steamgriddbgrid">SteamGridDbGrid</a> to Ste
 | ---- | ----------- |
 | gameId | *System.Int32*<br>SteamGridDB Game ID |
 | filePath | *System.String*<br>Full path to the file that represents an image. Must contain data following MIME types: image/png, image/vnd.microsoft.icon (.ico file) |
+| style | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Style of Icon image for filters |
 
 #### Returns
 
@@ -806,7 +808,7 @@ Uploads image from file as <a href="#steamgriddbgrid">SteamGridDbGrid</a> to Ste
 
 *Exceptions.InvalidMimeTypeException:* When data in stream doesn't represent correct MIME type
 
-### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadLogoAsync(gameId, imageStream)
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadLogoAsync(gameId, imageStream, style)
 
 Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="#steamgriddblogo">SteamGridDbLogo</a> to SteamGridDB
 
@@ -814,6 +816,7 @@ Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="
 | ---- | ----------- |
 | gameId | *System.Int32*<br>SteamGridDB Game ID |
 | imageStream | *System.IO.Stream*<br><a href="#system.io.stream">System.IO.Stream</a> of data, that represents an image. Must contain data following MIME types: image/png |
+| style | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Style of Logo image for filters |
 
 #### Returns
 
@@ -833,7 +836,7 @@ Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="
 
 *Exceptions.InvalidMimeTypeException:* When data in stream doesn't represent correct MIME type
 
-### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadLogoFromFileAsync(gameId, filePath)
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadLogoFromFileAsync(gameId, filePath, style)
 
 Uploads image from file as <a href="#steamgriddblogo">SteamGridDbLogo</a> to SteamGridDB
 
@@ -841,6 +844,7 @@ Uploads image from file as <a href="#steamgriddblogo">SteamGridDbLogo</a> to Ste
 | ---- | ----------- |
 | gameId | *System.Int32*<br>SteamGridDB Game ID |
 | filePath | *System.String*<br>Full path to the file that represents an image. Must contain data following MIME types: image/png |
+| style | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Style of Logo image for filters |
 
 #### Returns
 
