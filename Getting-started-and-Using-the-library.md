@@ -1,3 +1,5 @@
+This page contains brief information on how to setup and start using this library. If you want to get more information about certain method, class or enum, please refer to [[XML documentation|Library-XML-Documentation]]
+
 # Installation
 
 * Install package using IDE NuGet Package Manager by searching `SteamGridDB.NET`
