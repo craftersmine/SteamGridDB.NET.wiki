@@ -9,7 +9,7 @@ This page contains brief information on how to setup and start using this librar
 * Use this NuGet command `Install-Package craftersmine.SteamGridDB.Net`
 
 # Using the API
-First, instantiate a new instance of `SteamGridDb` class with your API key
+First, instantiate a new instance of `SteamGridDb` class with your API key. You can get API key [here](https://www.steamgriddb.com/profile/preferences/api)
 ```csharp
 SteamGridDb sgdb = new SteamGridDb("your_api_key");
 ```
