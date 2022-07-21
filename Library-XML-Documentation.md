@@ -3,49 +3,49 @@
 <table>
 <tbody>
 <tr>
-<td><a href="#exceptiontype"><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/>
+<td><a href="#-exceptiontype"><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/>
 ExceptionType</a></td>
-<td><a href="#invalidmimetypeexception"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> InvalidMimeTypeException</a></td>
+<td><a href="#-invalidmimetypeexception"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> InvalidMimeTypeException</a></td>
 </tr>
 <tr>
-<td><a href="#steamgriddbbadrequestexception"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbBadRequestException</a></td>
-<td><a href="#steamgriddbexception"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbException</a></td>
+<td><a href="#-steamgriddbbadrequestexception"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbBadRequestException</a></td>
+<td><a href="#-steamgriddbexception"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbException</a></td>
 </tr>
 <tr>
-<td><a href="#steamgriddbforbiddenexception"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbForbiddenException</a></td>
-<td><a href="#steamgriddbnotfoundexception"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbNotFoundException</a></td>
+<td><a href="#-steamgriddbforbiddenexception"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbForbiddenException</a></td>
+<td><a href="#-steamgriddbnotfoundexception"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbNotFoundException</a></td>
 </tr>
 <tr>
-<td><a href="#steamgriddbunauthorizedexception"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbUnauthorizedException</a></td>
-<td><a href="#steamauthor"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamAuthor</a></td>
+<td><a href="#-steamgriddbunauthorizedexception"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbUnauthorizedException</a></td>
+<td><a href="#-steamauthor"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamAuthor</a></td>
 </tr>
 
 <tr>
-<td><a href="#steamgriddb"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDb</a></td>
-<td><a href="#steamgriddbdimensions"><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/> SteamGridDbDimensions</a></td>
+<td><a href="#-steamgriddb"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDb</a></td>
+<td><a href="#-steamgriddbdimensions"><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/> SteamGridDbDimensions</a></td>
 </tr>
 <tr>
-<td><a href="#steamgriddbformats"><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/> SteamGridDbFormats</a></td>
-<td><a href="#steamgriddbgame"><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/> SteamGridDbGame</a></td>
+<td><a href="#-steamgriddbformats"><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/> SteamGridDbFormats</a></td>
+<td><a href="#-steamgriddbgame"><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/> SteamGridDbGame</a></td>
 </tr>
 <tr>
-<td><a href="#steamgriddbgameplatform"><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/> SteamGridDbGamePlatform</a></td>
-<td><a href="#steamgriddbgrid"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbGrid</a></td>
+<td><a href="#-steamgriddbgameplatform"><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/> SteamGridDbGamePlatform</a></td>
+<td><a href="#-steamgriddbgrid"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbGrid</a></td>
 </tr>
 <tr>
-<td><a href="#steamgriddbhero"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbHero</a></td>
-<td><a href="#steamgriddbicon"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbIcon</a></td>
+<td><a href="#-steamgriddbhero"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbHero</a></td>
+<td><a href="#-steamgriddbicon"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbIcon</a></td>
 </tr>
 <tr>
-<td><a href="#steamgriddblogo"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbLogo</a></td>
-<td><a href="#steamgriddbobject"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbObject</a></td>
+<td><a href="#-steamgriddblogo"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbLogo</a></td>
+<td><a href="#-steamgriddbobject"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbObject</a></td>
 </tr>
 <tr>
-<td><a href="#steamgriddbresponse"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbResponse</a></td>
-<td><a href="#steamgriddbstyles"><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/> SteamGridDbStyles</a></td>
+<td><a href="#-steamgriddbresponse"><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> SteamGridDbResponse</a></td>
+<td><a href="#-steamgriddbstyles"><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/> SteamGridDbStyles</a></td>
 </tr>
 <tr>
-<td><a href="#steamgriddbtypes"><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/> SteamGridDbTypes</a></td>
+<td><a href="#-steamgriddbtypes"><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/> SteamGridDbTypes</a></td>
 <td></td>
 </tr>
 </tbody>
@@ -81,26 +81,26 @@ Gets an array of SteamGridDB API response error messages, when request is not su
 ---
 
 ## ![Class_16x](https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg) SteamGridDbBadRequestException
-_inherited from_ [`SteamGridDbException`](#steamgriddbexception)
+_inherited from_ [`SteamGridDbException`](#-steamgriddbexception)
 
 The exception that is thrown when a bad request is returned by SteamGridDB API
 
 ---
 
 ## ![Class_16x](https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg) SteamGridDbForbiddenException
-_inherited from_ [`SteamGridDbException`](#steamgriddbexception)
+_inherited from_ [`SteamGridDbException`](#-steamgriddbexception)
 
 The exception that is thrown when SteamGridDB returns a Forbidden response. Probably because user doesn't own an item
 
 
 ## ![Class_16x](https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg) SteamGridDbNotFoundException
-_inherited from_ [`SteamGridDbException`](#steamgriddbexception)
+_inherited from_ [`SteamGridDbException`](#-steamgriddbexception)
 
 The exception that is thrown when item is not found in SteamGridDB
 
 
 ## ![Class_16x](https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg) SteamGridDbUnauthorizedException
-_inherited from_ [`SteamGridDbException`](#steamgriddbexception)
+_inherited from_ [`SteamGridDbException`](#-steamgriddbexception)
 
 The exception that is thrown when invalid API key is provided
 
@@ -160,7 +160,7 @@ Removes single <a href="#steamgriddbgrid">SteamGridDbGrid</a> with specified ID 
 
 | Name | Description |
 | ---- | ----------- |
-| gridId | *System.Int32*<br>ID of <a href="#steamgriddbgrid">SteamGridDbGrid</a> object to remove |
+| gridId | *System.Int32*<br>ID of <a href="#-steamgriddbgrid">SteamGridDbGrid</a> object to remove |
 
 #### Returns
 
@@ -182,7 +182,7 @@ Removes <a href="#steamgriddbgrid">SteamGridDbGrid</a> with specified IDs from s
 
 | Name | Description |
 | ---- | ----------- |
-| gridIds | *System.Int32[]*<br>List of IDs of <a href="#steamgriddbgrid">SteamGridDbGrid</a> objects |
+| gridIds | *System.Int32[]*<br>List of IDs of <a href="#-steamgriddbgrid">SteamGridDbGrid</a> objects |
 
 #### Returns
 
@@ -200,11 +200,11 @@ Removes <a href="#steamgriddbgrid">SteamGridDbGrid</a> with specified IDs from s
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) DeleteHeroAsync(heroId)
 
-Removes single <a href="#steamgriddbhero">SteamGridDbHero</a> with specified ID from server
+Removes single <a href="#-steamgriddbhero">SteamGridDbHero</a> with specified ID from server
 
 | Name | Description |
 | ---- | ----------- |
-| heroId | *System.Int32*<br>ID of <a href="#steamgriddbhero">SteamGridDbHero</a> object to remove |
+| heroId | *System.Int32*<br>ID of <a href="#-steamgriddbhero">SteamGridDbHero</a> object to remove |
 
 #### Returns
 
@@ -222,11 +222,11 @@ Removes single <a href="#steamgriddbhero">SteamGridDbHero</a> with specified ID 
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) DeleteHeroesAsync(heroIds)
 
-Removes <a href="#steamgriddbhero">SteamGridDbHero</a> with specified IDs from server
+Removes <a href="#-steamgriddbhero">SteamGridDbHero</a> with specified IDs from server
 
 | Name | Description |
 | ---- | ----------- |
-| heroIds | *System.Int32[]*<br>List of IDs of <a href="#steamgriddbhero">SteamGridDbHero</a> objects |
+| heroIds | *System.Int32[]*<br>List of IDs of <a href="#-steamgriddbhero">SteamGridDbHero</a> objects |
 
 #### Returns
 
@@ -244,11 +244,11 @@ Removes <a href="#steamgriddbhero">SteamGridDbHero</a> with specified IDs from s
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) DeleteIconAsync(iconId)
 
-Removes single <a href="#steamgriddbicon">SteamGridDbIcon</a> with specified ID from server
+Removes single <a href="#-steamgriddbicon">SteamGridDbIcon</a> with specified ID from server
 
 | Name | Description |
 | ---- | ----------- |
-| iconId | *System.Int32*<br>ID of <a href="#steamgriddbicon">SteamGridDbIcon</a> object to remove |
+| iconId | *System.Int32*<br>ID of <a href="#-steamgriddbicon">SteamGridDbIcon</a> object to remove |
 
 #### Returns
 
@@ -266,11 +266,11 @@ Removes single <a href="#steamgriddbicon">SteamGridDbIcon</a> with specified ID 
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) DeleteIconsAsync(iconIds)
 
-Removes <a href="#steamgriddbicon">SteamGridDbIcon</a> with specified IDs from server
+Removes <a href="#-steamgriddbicon">SteamGridDbIcon</a> with specified IDs from server
 
 | Name | Description |
 | ---- | ----------- |
-| iconIds | *System.Int32[]*<br>List of IDs of <a href="#steamgriddbicon">SteamGridDbIcon</a> objects |
+| iconIds | *System.Int32[]*<br>List of IDs of <a href="#-steamgriddbicon">SteamGridDbIcon</a> objects |
 
 #### Returns
 
@@ -288,11 +288,11 @@ Removes <a href="#steamgriddbicon">SteamGridDbIcon</a> with specified IDs from s
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) DeleteLogoAsync(logoId)
 
-Removes single <a href="#steamgriddblogo">SteamGridDbLogo</a> with specified ID from server
+Removes single <a href="#-steamgriddblogo">SteamGridDbLogo</a> with specified ID from server
 
 | Name | Description |
 | ---- | ----------- |
-| logoId | *System.Int32*<br>ID of <a href="#steamgriddblogo">SteamGridDbLogo</a> object to remove |
+| logoId | *System.Int32*<br>ID of <a href="#-steamgriddblogo">SteamGridDbLogo</a> object to remove |
 
 #### Returns
 
@@ -310,11 +310,11 @@ Removes single <a href="#steamgriddblogo">SteamGridDbLogo</a> with specified ID 
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) DeleteLogosAsync(logoIds)
 
-Removes <a href="#steamgriddblogo">SteamGridDbLogo</a> with specified IDs from server
+Removes <a href="#-steamgriddblogo">SteamGridDbLogo</a> with specified IDs from server
 
 | Name | Description |
 | ---- | ----------- |
-| logoIds | *System.Int32[]*<br>List of IDs of <a href="#steamgriddblogo">SteamGridDbLogo</a> objects |
+| logoIds | *System.Int32[]*<br>List of IDs of <a href="#-steamgriddblogo">SteamGridDbLogo</a> objects |
 
 #### Returns
 
@@ -344,7 +344,7 @@ Gets game information from SteamGridDB server by SteamGridDB game ID
 
 #### Returns
 
-Game information <a href="#steamgriddbgame">SteamGridDbGame</a> object if succeeded
+Game information <a href="#-steamgriddbgame">SteamGridDbGame</a> object if succeeded
 
 *Exceptions.SteamGridDbNotFoundException:* When item is not found on server
 
@@ -366,7 +366,7 @@ Gets game information from SteamGridDB server by game Steam app ID
 
 #### Returns
 
-Game information <a href="#steamgriddbgame">SteamGridDbGame</a> object if succeeded
+Game information <a href="#-steamgriddbgame">SteamGridDbGame</a> object if succeeded
 
 *Exceptions.SteamGridDbNotFoundException:* When item is not found on server
 
@@ -380,21 +380,21 @@ Game information <a href="#steamgriddbgame">SteamGridDbGame</a> object if succee
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetGridsByGameIdAsync(gameId, nsfw, humorous, styles, dimensions, formats, types)
 
-Gets <a href="#steamgriddbgrid">SteamGridDbGrid</a> array for specified game with specified filters
+Gets <a href="#-steamgriddbgrid">SteamGridDbGrid</a> array for specified game with specified filters
 
 | Name | Description |
 | ---- | ----------- |
 | gameId | *System.Int32*<br>SteamGridDB game ID of game |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
-| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#steamgriddbstyles.allgrids">SteamGridDbStyles.AllGrids</a> |
-| dimensions | *craftersmine.SteamGridDBNet.SteamGridDbDimensions*<br>Bitmask for dimensions filter. Allowed values see in <a href="#steamgriddbdimensions.allgrids">SteamGridDbDimensions.AllGrids</a> |
-| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#steamgriddbformats.all">SteamGridDbFormats.All</a> |
-| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#steamgriddbtypes.all">SteamGridDbTypes.All</a> |
+| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-steamgriddbstyles.allgrids">SteamGridDbStyles.AllGrids</a> |
+| dimensions | *craftersmine.SteamGridDBNet.SteamGridDbDimensions*<br>Bitmask for dimensions filter. Allowed values see in <a href="#-steamgriddbdimensions.allgrids">SteamGridDbDimensions.AllGrids</a> |
+| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.all">SteamGridDbFormats.All</a> |
+| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#-steamgriddbtypes.all">SteamGridDbTypes.All</a> |
 
 #### Returns
 
-<a href="#steamgriddbgrid">SteamGridDbGrid</a> array of results
+<a href="#-steamgriddbgrid">SteamGridDbGrid</a> array of results
 
 *Exceptions.SteamGridDbNotFoundException:* When item is not found on server
 
@@ -408,7 +408,7 @@ Gets <a href="#steamgriddbgrid">SteamGridDbGrid</a> array for specified game wit
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetGridsByPlatformGameIdAsync(platform, platformGameId, nsfw, humorous, styles, dimensions, formats, types)
 
-Gets <a href="#steamgriddbgrid">SteamGridDbGrid</a> array for specified game by selected platform and platform specific Game ID (like Steam App ID) with specified filters
+Gets <a href="#-steamgriddbgrid">SteamGridDbGrid</a> array for specified game by selected platform and platform specific Game ID (like Steam App ID) with specified filters
 
 | Name | Description |
 | ---- | ----------- |
@@ -416,14 +416,14 @@ Gets <a href="#steamgriddbgrid">SteamGridDbGrid</a> array for specified game by 
 | platformGameId | *System.Int32*<br>Platform specific game ID of game |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
-| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#steamgriddbstyles.allgrids">SteamGridDbStyles.AllGrids</a> |
-| dimensions | *craftersmine.SteamGridDBNet.SteamGridDbDimensions*<br>Bitmask for dimensions filter. Allowed values see in <a href="#steamgriddbdimensions.allgrids">SteamGridDbDimensions.AllGrids</a> |
-| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#steamgriddbformats.all">SteamGridDbFormats.All</a> |
-| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#steamgriddbtypes.all">SteamGridDbTypes.All</a> |
+| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-steamgriddbstyles.allgrids">SteamGridDbStyles.AllGrids</a> |
+| dimensions | *craftersmine.SteamGridDBNet.SteamGridDbDimensions*<br>Bitmask for dimensions filter. Allowed values see in <a href="#-steamgriddbdimensions.allgrids">SteamGridDbDimensions.AllGrids</a> |
+| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.all">SteamGridDbFormats.All</a> |
+| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#-steamgriddbtypes.all">SteamGridDbTypes.All</a> |
 
 #### Returns
 
-<a href="#steamgriddbgrid">SteamGridDbGrid</a> array of results
+<a href="#-steamgriddbgrid">SteamGridDbGrid</a> array of results
 
 *Exceptions.SteamGridDbNotFoundException:* When item is not found on server
 
@@ -446,14 +446,14 @@ Gets <a href="#steamgriddbhero">SteamGridDbHero</a> array for specified game wit
 | gameId | *System.Int32*<br>SteamGridDB game ID of game |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
-| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#steamgriddbstyles.allheroes">SteamGridDbStyles.AllHeroes</a> |
-| dimensions | *craftersmine.SteamGridDBNet.SteamGridDbDimensions*<br>Bitmask for dimensions filter. Allowed values see in <a href="#steamgriddbdimensions.allheroes">SteamGridDbDimensions.AllHeroes</a> |
-| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#steamgriddbformats.all">SteamGridDbFormats.All</a> |
-| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#steamgriddbtypes.all">SteamGridDbTypes.All</a> |
+| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-steamgriddbstyles.allheroes">SteamGridDbStyles.AllHeroes</a> |
+| dimensions | *craftersmine.SteamGridDBNet.SteamGridDbDimensions*<br>Bitmask for dimensions filter. Allowed values see in <a href="#-steamgriddbdimensions.allheroes">SteamGridDbDimensions.AllHeroes</a> |
+| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.all">SteamGridDbFormats.All</a> |
+| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#-steamgriddbtypes.all">SteamGridDbTypes.All</a> |
 
 #### Returns
 
-<a href="#steamgriddbgrid">SteamGridDbGrid</a> array of results
+<a href="#-steamgriddbgrid">SteamGridDbGrid</a> array of results
 
 *Exceptions.SteamGridDbNotFoundException:* When item is not found on server
 
@@ -467,7 +467,7 @@ Gets <a href="#steamgriddbhero">SteamGridDbHero</a> array for specified game wit
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetHeroesByPlatformGameIdAsync(platform, platformGameId, nsfw, humorous, styles, dimensions, formats, types)
 
-Gets <a href="#steamgriddbhero">SteamGridDbHero</a> array for specified game by selected platform and platform specific Game ID (like Steam App ID) with specified filters
+Gets <a href="#-steamgriddbhero">SteamGridDbHero</a> array for specified game by selected platform and platform specific Game ID (like Steam App ID) with specified filters
 
 | Name | Description |
 | ---- | ----------- |
@@ -475,14 +475,14 @@ Gets <a href="#steamgriddbhero">SteamGridDbHero</a> array for specified game by 
 | platformGameId | *System.Int32*<br>Platform specific game ID of game |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
-| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#steamgriddbstyles.allheroes">SteamGridDbStyles.AllHeroes</a> |
-| dimensions | *craftersmine.SteamGridDBNet.SteamGridDbDimensions*<br>Bitmask for dimensions filter. Allowed values see in <a href="#steamgriddbdimensions.allheroes">SteamGridDbDimensions.AllHeroes</a> |
-| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#steamgriddbformats.all">SteamGridDbFormats.All</a> |
-| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#steamgriddbtypes.all">SteamGridDbTypes.All</a> |
+| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-steamgriddbstyles.allheroes">SteamGridDbStyles.AllHeroes</a> |
+| dimensions | *craftersmine.SteamGridDBNet.SteamGridDbDimensions*<br>Bitmask for dimensions filter. Allowed values see in <a href="#-steamgriddbdimensions.allheroes">SteamGridDbDimensions.AllHeroes</a> |
+| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.all">SteamGridDbFormats.All</a> |
+| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#-steamgriddbtypes.all">SteamGridDbTypes.All</a> |
 
 #### Returns
 
-<a href="#steamgriddbgrid">SteamGridDbGrid</a> array of results
+<a href="#-steamgriddbgrid">SteamGridDbGrid</a> array of results
 
 *Exceptions.SteamGridDbNotFoundException:* When item is not found on server
 
@@ -498,20 +498,20 @@ Gets <a href="#steamgriddbhero">SteamGridDbHero</a> array for specified game by 
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetIconsByGameIdAsync(gameId, nsfw, humorous, styles, formats, types)
 
-Gets <a href="#steamgriddbicon">SteamGridDbIcon</a> array for specified game with specified filters
+Gets <a href="#-steamgriddbicon">SteamGridDbIcon</a> array for specified game with specified filters
 
 | Name | Description |
 | ---- | ----------- |
 | gameId | *System.Int32*<br>SteamGridDB game ID of game |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
-| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#steamgriddbstyles.allicons">SteamGridDbStyles.AllIcons</a> |
-| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#steamgriddbformats.allicons">SteamGridDbFormats.AllIcons</a> |
-| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#steamgriddbtypes.all">SteamGridDbTypes.All</a> |
+| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-steamgriddbstyles.allicons">SteamGridDbStyles.AllIcons</a> |
+| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.allicons">SteamGridDbFormats.AllIcons</a> |
+| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="-#steamgriddbtypes.all">SteamGridDbTypes.All</a> |
 
 #### Returns
 
-<a href="#steamgriddbgrid">SteamGridDbGrid</a> array of results
+<a href="#-steamgriddbgrid">SteamGridDbGrid</a> array of results
 
 *Exceptions.SteamGridDbNotFoundException:* When item is not found on server
 
@@ -525,7 +525,7 @@ Gets <a href="#steamgriddbicon">SteamGridDbIcon</a> array for specified game wit
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetIconsByPlatformGameIdAsync(platform, platformGameId, nsfw, humorous, styles, formats, types)
 
-Gets <a href="#steamgriddbicon">SteamGridDbIcon</a> array for specified game by selected platform and platform specific Game ID (like Steam App ID) with specified filters
+Gets <a href="#-steamgriddbicon">SteamGridDbIcon</a> array for specified game by selected platform and platform specific Game ID (like Steam App ID) with specified filters
 
 | Name | Description |
 | ---- | ----------- |
@@ -533,13 +533,13 @@ Gets <a href="#steamgriddbicon">SteamGridDbIcon</a> array for specified game by 
 | platformGameId | *System.Int32*<br>Platform specific game ID of game |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
-| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#steamgriddbstyles.allicons">SteamGridDbStyles.AllIcons</a> |
-| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#steamgriddbformats.allicons">SteamGridDbFormats.AllIcons</a> |
-| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#steamgriddbtypes.all">SteamGridDbTypes.All</a> |
+| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-steamgriddbstyles.allicons">SteamGridDbStyles.AllIcons</a> |
+| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.allicons">SteamGridDbFormats.AllIcons</a> |
+| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#-steamgriddbtypes.all">SteamGridDbTypes.All</a> |
 
 #### Returns
 
-<a href="#steamgriddbgrid">SteamGridDbGrid</a> array of results
+<a href="#-steamgriddbgrid">SteamGridDbGrid</a> array of results
 
 *Exceptions.SteamGridDbNotFoundException:* When item is not found on server
 
@@ -555,20 +555,20 @@ Gets <a href="#steamgriddbicon">SteamGridDbIcon</a> array for specified game by 
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetLogosByGameIdAsync(gameId, nsfw, humorous, styles, formats, types)
 
-Gets <a href="#steamgriddblogo">SteamGridDbLogo</a> array for specified game with specified filters
+Gets <a href="#-steamgriddblogo">SteamGridDbLogo</a> array for specified game with specified filters
 
 | Name | Description |
 | ---- | ----------- |
 | gameId | *System.Int32*<br>SteamGridDB game ID of game |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
-| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#steamgriddbstyles.alllogos">SteamGridDbStyles.AllLogos</a> |
-| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#steamgriddbformats.all">SteamGridDbFormats.All</a> |
-| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#steamgriddbtypes.all">SteamGridDbTypes.All</a> |
+| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-steamgriddbstyles.alllogos">SteamGridDbStyles.AllLogos</a> |
+| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.all">SteamGridDbFormats.All</a> |
+| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#-steamgriddbtypes.all">SteamGridDbTypes.All</a> |
 
 #### Returns
 
-<a href="#steamgriddbgrid">SteamGridDbGrid</a> array of results
+<a href="#-steamgriddbgrid">SteamGridDbGrid</a> array of results
 
 *Exceptions.SteamGridDbNotFoundException:* When item is not found on server
 
@@ -582,7 +582,7 @@ Gets <a href="#steamgriddblogo">SteamGridDbLogo</a> array for specified game wit
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetLogosByPlatformGameIdAsync(platform, platformGameId, nsfw, humorous, styles, formats, types)
 
-Gets <a href="#steamgriddblogo">SteamGridDbLogo</a> array for specified game by selected platform and platform specific Game ID (like Steam App ID) with specified filters
+Gets <a href="#-steamgriddblogo">SteamGridDbLogo</a> array for specified game by selected platform and platform specific Game ID (like Steam App ID) with specified filters
 
 | Name | Description |
 | ---- | ----------- |
@@ -590,13 +590,13 @@ Gets <a href="#steamgriddblogo">SteamGridDbLogo</a> array for specified game by 
 | platformGameId | *System.Int32*<br>Platform specific game ID of game |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
-| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#steamgriddbstyles.alllogos">SteamGridDbStyles.AllLogos</a> |
-| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#steamgriddbformats.all">SteamGridDbFormats.All</a> |
-| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#steamgriddbtypes.all">SteamGridDbTypes.All</a> |
+| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-steamgriddbstyles.alllogos">SteamGridDbStyles.AllLogos</a> |
+| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.all">SteamGridDbFormats.All</a> |
+| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#-steamgriddbtypes.all">SteamGridDbTypes.All</a> |
 
 #### Returns
 
-<a href="#steamgriddbgrid">SteamGridDbGrid</a> array of results
+<a href="#-steamgriddbgrid">SteamGridDbGrid</a> array of results
 
 *Exceptions.SteamGridDbNotFoundException:* When item is not found on server
 
@@ -612,7 +612,7 @@ Gets <a href="#steamgriddblogo">SteamGridDbLogo</a> array for specified game by 
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) SearchForGamesAsync(searchTerm)
 
-Searches for <a href="#steamgriddbgame">SteamGridDbGame</a> object array by specified search term
+Searches for <a href="#-steamgriddbgame">SteamGridDbGame</a> object array by specified search term
 
 | Name | Description |
 | ---- | ----------- |
@@ -620,7 +620,7 @@ Searches for <a href="#steamgriddbgame">SteamGridDbGame</a> object array by spec
 
 #### Returns
 
-Array of <a href="#steamgriddbgame">SteamGridDbGame</a> objects, otherwise empty array or null
+Array of <a href="#-steamgriddbgame">SteamGridDbGame</a> objects, otherwise empty array or null
 
 *Exceptions.SteamGridDbNotFoundException:* When item is not found on server
 
@@ -634,12 +634,12 @@ Array of <a href="#steamgriddbgame">SteamGridDbGame</a> objects, otherwise empty
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadGridAsync(gameId, imageStream, style)
 
-Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="#steamgriddbgrid">SteamGridDbGrid</a> to SteamGridDB
+Uploads image from <a href="https://docs.microsoft.com/en-us/dotnet/api/system.io.stream?view=net-6.0">System.IO.Stream</a> as <a href="#steamgriddbgrid">SteamGridDbGrid</a> to SteamGridDB
 
 | Name | Description |
 | ---- | ----------- |
 | gameId | *System.Int32*<br>SteamGridDB Game ID |
-| imageStream | *System.IO.Stream*<br><a href="#system.io.stream">System.IO.Stream</a> of data, that represents an image. Must contain data following MIME types: image/png, image/jpeg |
+| imageStream | *System.IO.Stream*<br><a href="https://docs.microsoft.com/en-us/dotnet/api/system.io.stream?view=net-6.0">System.IO.Stream</a> of data, that represents an image. Must contain data following MIME types: image/png, image/jpeg |
 | style | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Style of Grid image for filters |
 
 #### Returns
@@ -664,7 +664,7 @@ Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadGridFromFileAsync(gameId, filePath, style)
 
-Uploads image from file as <a href="#steamgriddbgrid">SteamGridDbGrid</a> to SteamGridDB
+Uploads image from file as <a href="#-steamgriddbgrid">SteamGridDbGrid</a> to SteamGridDB
 
 | Name | Description |
 | ---- | ----------- |
@@ -694,12 +694,12 @@ Uploads image from file as <a href="#steamgriddbgrid">SteamGridDbGrid</a> to Ste
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadHeroAsync(gameId, imageStream, style)
 
-Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="#steamgriddbhero">SteamGridDbHero</a> to SteamGridDB
+Uploads image from <a href="https://docs.microsoft.com/en-us/dotnet/api/system.io.stream?view=net-6.0">System.IO.Stream</a> as <a href="#-steamgriddbhero">SteamGridDbHero</a> to SteamGridDB
 
 | Name | Description |
 | ---- | ----------- |
 | gameId | *System.Int32*<br>SteamGridDB Game ID |
-| imageStream | *System.IO.Stream*<br><a href="#system.io.stream">System.IO.Stream</a> of data, that represents an image. Must contain data following MIME types: image/png, image/jpeg |
+| imageStream | *System.IO.Stream*<br><a href="https://docs.microsoft.com/en-us/dotnet/api/system.io.stream?view=net-6.0">System.IO.Stream</a> of data, that represents an image. Must contain data following MIME types: image/png, image/jpeg |
 | style | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Style of Hero image for filters |
 
 #### Returns
@@ -724,7 +724,7 @@ Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadHeroFromFileAsync(gameId, filePath, style)
 
-Uploads image from file as <a href="#steamgriddbhero">SteamGridDbHero</a> to SteamGridDB
+Uploads image from file as <a href="#-steamgriddbhero">SteamGridDbHero</a> to SteamGridDB
 
 | Name | Description |
 | ---- | ----------- |
@@ -754,12 +754,12 @@ Uploads image from file as <a href="#steamgriddbhero">SteamGridDbHero</a> to Ste
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadIconAsync(gameId, imageStream, style)
 
-Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="#steamgriddbicon">SteamGridDbIcon</a> to SteamGridDB
+Uploads image from <a href="https://docs.microsoft.com/en-us/dotnet/api/system.io.stream?view=net-6.0">System.IO.Stream</a> as <a href="#-steamgriddbicon">SteamGridDbIcon</a> to SteamGridDB
 
 | Name | Description |
 | ---- | ----------- |
 | gameId | *System.Int32*<br>SteamGridDB Game ID |
-| imageStream | *System.IO.Stream*<br><a href="#system.io.stream">System.IO.Stream</a> of data, that represents an image. Must contain data following MIME types: image/png, image/vnd.microsoft.icon (.ico file) |
+| imageStream | *System.IO.Stream*<br><a href="https://docs.microsoft.com/en-us/dotnet/api/system.io.stream?view=net-6.0">System.IO.Stream</a> of data, that represents an image. Must contain data following MIME types: image/png, image/vnd.microsoft.icon (.ico file) |
 | style | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Style of Icon image for filters |
 
 #### Returns
@@ -782,7 +782,7 @@ Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadIconFromFileAsync(gameId, filePath)
 
-Uploads image from file as <a href="#steamgriddbgrid">SteamGridDbGrid</a> to SteamGridDB
+Uploads image from file as <a href="#-steamgriddbgrid">SteamGridDbGrid</a> to SteamGridDB
 
 | Name | Description |
 | ---- | ----------- |
@@ -810,12 +810,12 @@ Uploads image from file as <a href="#steamgriddbgrid">SteamGridDbGrid</a> to Ste
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadLogoAsync(gameId, imageStream, style)
 
-Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="#steamgriddblogo">SteamGridDbLogo</a> to SteamGridDB
+Uploads image from <a href="https://docs.microsoft.com/en-us/dotnet/api/system.io.stream?view=net-6.0">System.IO.Stream</a> as <a href="#-steamgriddblogo">SteamGridDbLogo</a> to SteamGridDB
 
 | Name | Description |
 | ---- | ----------- |
 | gameId | *System.Int32*<br>SteamGridDB Game ID |
-| imageStream | *System.IO.Stream*<br><a href="#system.io.stream">System.IO.Stream</a> of data, that represents an image. Must contain data following MIME types: image/png |
+| imageStream | *System.IO.Stream*<br><a href="https://docs.microsoft.com/en-us/dotnet/api/system.io.stream?view=net-6.0">System.IO.Stream</a> of data, that represents an image. Must contain data following MIME types: image/png |
 | style | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Style of Logo image for filters |
 
 #### Returns
@@ -838,7 +838,7 @@ Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadLogoFromFileAsync(gameId, filePath, style)
 
-Uploads image from file as <a href="#steamgriddblogo">SteamGridDbLogo</a> to SteamGridDB
+Uploads image from file as <a href="#-steamgriddblogo">SteamGridDbLogo</a> to SteamGridDB
 
 | Name | Description |
 | ---- | ----------- |
@@ -889,7 +889,7 @@ Gets  if game is verified on SteamGridDB, otherwise
 ---
 
 ## ![Class_16x](https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg) SteamGridDbGrid
-_inherited from_ [`SteamGridDbObject`](#steamgriddbobject)
+_inherited from_ [`SteamGridDbObject`](#-steamgriddbobject)
 
 Represents a Grid item from SteamGridDB. This class cannot be inherited
 
@@ -900,7 +900,7 @@ Gets a user-specified tags for grid
 ---
 
 ## ![Class_16x](https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg) SteamGridDbHero
-_inherited from_ [`SteamGridDbObject`](#steamgriddbobject)
+_inherited from_ [`SteamGridDbObject`](#-steamgriddbobject)
 
 Represents a Hero item from SteamGridDB. This class cannot be inherited
 
@@ -911,14 +911,14 @@ Gets a user-specified tags for Hero
 ---
 
 ## ![Class_16x](https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg) SteamGridDbIcon
-_inherited from_ [`SteamGridDbObject`](#steamgriddbobject)
+_inherited from_ [`SteamGridDbObject`](#-steamgriddbobject)
 
 Represents an Icon item from SteamGridDB. This class cannot be inherited
 
 ---
 
 ## ![Class_16x](https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg) SteamGridDbLogo
-_inherited from_ [`SteamGridDbObject`](#steamgriddbobject)
+_inherited from_ [`SteamGridDbObject`](#-steamgriddbobject)
 
 Represents a Logo item from SteamGridDB. This class cannot be inherited
 
@@ -926,11 +926,11 @@ Represents a Logo item from SteamGridDB. This class cannot be inherited
 
 ## ![Class_16x](https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg) SteamGridDbObject
 
-Represents a base object for all SteamGridDB objects, <a href="#steamgriddbgrid">SteamGridDbGrid</a>, <a href="#steamgriddbhero">SteamGridDbHero</a>, <a href="#steamgriddblogo">SteamGridDbLogo</a> and <a href="#steamgriddbicon">SteamGridDbIcon</a>
+Represents a base object for all SteamGridDB objects, <a href="#-steamgriddbgrid">SteamGridDbGrid</a>, <a href="#-steamgriddbhero">SteamGridDbHero</a>, <a href="#-steamgriddblogo">SteamGridDbLogo</a> and <a href="#-steamgriddbicon">SteamGridDbIcon</a>
 
 ### ![Property_16x](https://user-images.githubusercontent.com/11241645/179906670-b0b09934-90e5-49a0-b436-1d6b28400a29.svg) Author
 
-Gets a <a href="#steamauthor">SteamAuthor</a> object that created that item
+Gets a <a href="#-steamauthor">SteamAuthor</a> object that created that item
 
 ### ![Property_16x](https://user-images.githubusercontent.com/11241645/179906670-b0b09934-90e5-49a0-b436-1d6b28400a29.svg) CanCauseEpilepsy
 
@@ -1018,26 +1018,26 @@ Gets `true` if request succeeded, otherwise `false`
 
 ## ![EnumItem_16x](https://user-images.githubusercontent.com/11241645/179904412-51b4415c-854d-48cd-82e0-fc0cebfd0ea9.svg) SteamGridDbDimensions
 
-Contains all supported <a href="#steamgriddbgrid">SteamGridDbGrid</a> and <a href="#steamgriddbhero">SteamGridDbHero</a> dimensions
+Contains all supported <a href="#-steamgriddbgrid">SteamGridDbGrid</a> and <a href="#-steamgriddbhero">SteamGridDbHero</a> dimensions
 
 ### ![symbol-constant](https://user-images.githubusercontent.com/11241645/179907671-d8224292-63d3-45f6-97a7-2a6dd8e34c5f.svg) AllGrids
 
-Contains all supported dimensions for <a href="#steamgriddbgrid">SteamGridDbGrid</a> object: 
+Contains all supported dimensions for <a href="#-steamgriddbgrid">SteamGridDbGrid</a> object: 
 <br/>
-<a href="#w600h900">SteamGridDbDimensions.W600H900</a><br/>
-<a href="#w460h215">SteamGridDbDimensions.W460H215</a><br/>
-<a href="#w920h430">SteamGridDbDimensions.W920H430</a><br/>
-<a href="#w342h482">SteamGridDbDimensions.W342H482</a><br/>
-<a href="#w660h930">SteamGridDbDimensions.W660H930</a><br/>
-<a href="#w512h512">SteamGridDbDimensions.W512H512</a><br/>
-<a href="#w1024h1024">SteamGridDbDimensions.W1024H1024</a><br/>
+<a href="#-w600h900">SteamGridDbDimensions.W600H900</a><br/>
+<a href="#-w460h215">SteamGridDbDimensions.W460H215</a><br/>
+<a href="#-w920h430">SteamGridDbDimensions.W920H430</a><br/>
+<a href="#-w342h482">SteamGridDbDimensions.W342H482</a><br/>
+<a href="#-w660h930">SteamGridDbDimensions.W660H930</a><br/>
+<a href="#-w512h512">SteamGridDbDimensions.W512H512</a><br/>
+<a href="#-w1024h1024">SteamGridDbDimensions.W1024H1024</a><br/>
 
 ### ![symbol-constant](https://user-images.githubusercontent.com/11241645/179907671-d8224292-63d3-45f6-97a7-2a6dd8e34c5f.svg) AllHeroes
 
-Contains all supported dimensions for <a href="#steamgriddbhero">SteamGridDbHero</a> object: <br/>
-<a href="#w1920h620">SteamGridDbDimensions.W1920H620</a><br/>
-<a href="#w3840h1240">SteamGridDbDimensions.W3840H1240</a><br/>
-<a href="#w1600h650">SteamGridDbDimensions.W1600H650</a><br/>
+Contains all supported dimensions for <a href="#-steamgriddbhero">SteamGridDbHero</a> object: <br/>
+<a href="#-w1920h620">SteamGridDbDimensions.W1920H620</a><br/>
+<a href="#-w3840h1240">SteamGridDbDimensions.W3840H1240</a><br/>
+<a href="#-w1600h650">SteamGridDbDimensions.W1600H650</a><br/>
 
 ### ![symbol-constant](https://user-images.githubusercontent.com/11241645/179907671-d8224292-63d3-45f6-97a7-2a6dd8e34c5f.svg) W1024H1024
 
@@ -1087,15 +1087,15 @@ Contains all supported file types/MIME types by SteamGridDB
 
 ### ![symbol-constant](https://user-images.githubusercontent.com/11241645/179907671-d8224292-63d3-45f6-97a7-2a6dd8e34c5f.svg) All
 
-All types supported by <a href="#steamgriddbgrid">SteamGridDbGrid</a> and <a href="#steamgriddbhero">SteamGridDbHero</a>
+All types supported by <a href="#-steamgriddbgrid">SteamGridDbGrid</a> and <a href="#-steamgriddbhero">SteamGridDbHero</a>
 
 ### ![symbol-constant](https://user-images.githubusercontent.com/11241645/179907671-d8224292-63d3-45f6-97a7-2a6dd8e34c5f.svg) AllIcons
 
-All types supported by <a href="#steamgriddbicon">SteamGridDbIcon</a>
+All types supported by <a href="#-steamgriddbicon">SteamGridDbIcon</a>
 
 ### ![symbol-constant](https://user-images.githubusercontent.com/11241645/179907671-d8224292-63d3-45f6-97a7-2a6dd8e34c5f.svg) AllLogos
 
-All types supported by <a href="#steamgriddblogo">SteamGridDbLogo</a>
+All types supported by <a href="#-steamgriddblogo">SteamGridDbLogo</a>
 
 ### ![symbol-constant](https://user-images.githubusercontent.com/11241645/179907671-d8224292-63d3-45f6-97a7-2a6dd8e34c5f.svg) Ico
 
@@ -1163,33 +1163,33 @@ Contains all supported Style tags on SteamGridDB
 
 ### ![symbol-constant](https://user-images.githubusercontent.com/11241645/179907671-d8224292-63d3-45f6-97a7-2a6dd8e34c5f.svg) AllGrids
 
-All styles supported by <a href="#steamgriddbgrid">SteamGridDbGrid</a> objects: <br/>
-<a href="#alternate">SteamGridDbStyles.Alternate</a><br/>
-<a href="#blurred">SteamGridDbStyles.Blurred</a><br/>
-<a href="#whitelogo">SteamGridDbStyles.WhiteLogo</a><br/>
-<a href="#material">SteamGridDbStyles.Material</a><br/>
-<a href="#nologo">SteamGridDbStyles.NoLogo</a><br/>
+All styles supported by <a href="#-steamgriddbgrid">SteamGridDbGrid</a> objects: <br/>
+<a href="#-alternate">SteamGridDbStyles.Alternate</a><br/>
+<a href="#-blurred">SteamGridDbStyles.Blurred</a><br/>
+<a href="#-whitelogo">SteamGridDbStyles.WhiteLogo</a><br/>
+<a href="#-material">SteamGridDbStyles.Material</a><br/>
+<a href="#-nologo">SteamGridDbStyles.NoLogo</a><br/>
 
 ### ![symbol-constant](https://user-images.githubusercontent.com/11241645/179907671-d8224292-63d3-45f6-97a7-2a6dd8e34c5f.svg) AllHeroes
 
-All styles supported by <a href="#steamgriddbhero">SteamGridDbHero</a> objects: <br/>
-<a href="#alternate">SteamGridDbStyles.Alternate</a><br/>
-<a href="#blurred">SteamGridDbStyles.Blurred</a><br/>
-<a href="#material">SteamGridDbStyles.Material</a><br/>
+All styles supported by <a href="#-steamgriddbhero">SteamGridDbHero</a> objects: <br/>
+<a href="#-alternate">SteamGridDbStyles.Alternate</a><br/>
+<a href="#-blurred">SteamGridDbStyles.Blurred</a><br/>
+<a href="#-material">SteamGridDbStyles.Material</a><br/>
 
 ### ![symbol-constant](https://user-images.githubusercontent.com/11241645/179907671-d8224292-63d3-45f6-97a7-2a6dd8e34c5f.svg) AllIcons
 
-All styles supported by <a href="#steamgriddbicon">SteamGridDbIcon</a> objects: <br/>
-<a href="#official">SteamGridDbStyles.Official</a><br/>
-<a href="#custom">SteamGridDbStyles.Custom</a><br/>
+All styles supported by <a href="#-steamgriddbicon">SteamGridDbIcon</a> objects: <br/>
+<a href="#-official">SteamGridDbStyles.Official</a><br/>
+<a href="#-custom">SteamGridDbStyles.Custom</a><br/>
 
 ### ![symbol-constant](https://user-images.githubusercontent.com/11241645/179907671-d8224292-63d3-45f6-97a7-2a6dd8e34c5f.svg) AllLogos
 
-All styles supported by <a href="#steamgriddblogo">SteamGridDbLogo</a> objects: <br/>
-<a href="#official">SteamGridDbStyles.Official</a><br/>
-<a href="#white">SteamGridDbStyles.White</a><br/>
-<a href="#black">SteamGridDbStyles.Black</a><br/>
-<a href="#custom">SteamGridDbStyles.Custom</a><br/>
+All styles supported by <a href="#-steamgriddblogo">SteamGridDbLogo</a> objects: <br/>
+<a href="#-official">SteamGridDbStyles.Official</a><br/>
+<a href="#-white">SteamGridDbStyles.White</a><br/>
+<a href="#-black">SteamGridDbStyles.Black</a><br/>
+<a href="#-Fcustom">SteamGridDbStyles.Custom</a><br/>
 
 
 ### ![symbol-constant](https://user-images.githubusercontent.com/11241645/179907671-d8224292-63d3-45f6-97a7-2a6dd8e34c5f.svg) Alternate
