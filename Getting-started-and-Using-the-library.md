@@ -63,8 +63,8 @@ These methods also only accept SteamGridDB Game ID's
 
 `UploadGridFromFileAsync()` method works just as methods above, but instead of `Stream`, it requires string with full path to image file
 ```csharp
-bool success = sgdb.UploadGridAsync(int gameId, Stream data);
-bool success = sgdb.UploadGridFromFileAsync(int gameId, string filePath);
+bool success = sgdb.UploadGridAsync(int gameId, Stream data, SteamGridDbStyle style);
+bool success = sgdb.UploadGridFromFileAsync(int gameId, string filePath, SteamGridDbStyle style);
 ```
 
 To see what filetypes certain method accept, please refer to [[XML documentation|Library-XML-Documentation]]
