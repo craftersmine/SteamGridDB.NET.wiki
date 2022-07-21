@@ -55,7 +55,7 @@ All of these methods have optional parameters for applying filters. For addition
 
 To upload items to SteamGridDB, use `UploadGridAsync()` or `UploadGridFromFileAsync()` methods. If you want to upload something else, instead of Grids, refer to method naming [here](#if-you-want-to-get-something-else-instead-of-grids-use)
 
-`UploadGridAsync()` method expects two required parameters, `integer` for SteamGridDB game ID, and `Stream` of image data. It also have optional parameter that specifies style of the uploading item. However, methods `UploadLogoAsync()` and `UploadIconAsync()` and their counterparts that requires filepath does not have style parameter.
+`UploadGridAsync()` method expects two required parameters, `integer` for SteamGridDB game ID, and `Stream` of image data. It also have optional parameter that specifies style of the uploading item.
 
 These methods return `true` if item was uploaded and `false` or throws an exception when failed.
 
