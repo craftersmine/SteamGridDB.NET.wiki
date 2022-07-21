@@ -156,7 +156,7 @@ Cancels all HTTP client pending requests
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) DeleteGridAsync(gridId)
 
-Removes single <a href="#steamgriddbgrid">SteamGridDbGrid</a> with specified ID from server
+Removes single <a href="#-steamgriddbgrid">SteamGridDbGrid</a> with specified ID from server
 
 | Name | Description |
 | ---- | ----------- |
