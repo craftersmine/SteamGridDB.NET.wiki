@@ -46,7 +46,7 @@ ExceptionType</a></td>
 </tr>
 <tr>
 <td><a href="#-steamgriddbtypes"><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/> SteamGridDbTypes</a></td>
-<td></td>
+<td><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/> <a href="#-steamgriddbimageexception">SteamGridDbImageException</a></td>
 </tr>
 </tbody>
 </table>
@@ -57,8 +57,27 @@ ExceptionType</a></td>
 
 Contains types of exceptions
 
----
+### BadRequest
 
+When request to server constructed incorrectly
+
+### Forbidden
+
+When made request is forbidden on server
+
+### NotFound
+
+When resource not found on server
+
+### Unauthorized
+
+When unauthorized access to API made
+
+### Unknown
+
+When unknown error occurred
+
+---
 
 ## ![Class_16x](https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg) InvalidMimeTypeException
 
@@ -106,6 +125,12 @@ The exception that is thrown when invalid API key is provided
 
 ---
 
+## ![Class_16x](https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg) SteamGridDbImageException
+
+The exception that is thrown when image failed to load from specified URL
+
+---
+
 ## ![Class_16x](https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg) SteamAuthor
 
 Represents a Steam Author information. This class cannot be inherited
@@ -121,6 +146,10 @@ Gets a Steam username of author
 ### ![Property_16x](https://user-images.githubusercontent.com/11241645/179906670-b0b09934-90e5-49a0-b436-1d6b28400a29.svg) SteamId64
 
 Gets a SteamID64 of author
+
+### ![Property_16x](https://user-images.githubusercontent.com/11241645/179906670-b0b09934-90e5-49a0-b436-1d6b28400a29.svg) SteamProfileUrl
+
+Gets full URL to Steam Profile of Author
 
 ---
 
@@ -437,9 +466,37 @@ Gets <a href="#-steamgriddbgrid">SteamGridDbGrid</a> array for specified game by
 
 *System.ArgumentException:* When more than one platform selected
 
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetGridsForGameAsync(game, nsfw, humorous, styles, dimensions, formats, types)
+
+Gets <a href="#-steamgriddbgrid">SteamGridDbGrid</a> array for specified game with specified filters
+
+| Name | Description |
+| ---- | ----------- |
+| game | *craftersmine.SteamGridDBNet.SteamGridDbGame*<br><a href="#-steamgriddbgame">SteamGridDbGame</a> object for game data |
+| nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
+| humorous | *System.Boolean*<br>Include humorous results, default  |
+| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-allgrids">SteamGridDbStyles.AllGrids</a> |
+| dimensions | *craftersmine.SteamGridDBNet.SteamGridDbDimensions*<br>Bitmask for dimensions filter. Allowed values see in <a href="#-allgrids">SteamGridDbDimensions.AllGrids</a> |
+| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-all">SteamGridDbFormats.All</a> |
+| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#-all">SteamGridDbTypes.All</a> |
+
+#### Returns
+
+<a href="#steamgriddbgrid">SteamGridDbGrid</a> array of results
+
+*Exceptions.SteamGridDbNotFoundException:* When item is not found on server
+
+*Exceptions.SteamGridDbUnauthorizedException:* When your API key is invalid, not set, or you've reset it on API preferences page and use old one
+
+*Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
+
+*Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbException:* When unknown exception occurred in request
+
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetHeroesByGameIdAsync(gameId, nsfw, humorous, styles, dimensions, formats, types)
 
-Gets <a href="#steamgriddbhero">SteamGridDbHero</a> array for specified game with specified filters
+Gets <a href="#-steamgriddbhero">SteamGridDbHero</a> array for specified game with specified filters
 
 | Name | Description |
 | ---- | ----------- |
@@ -495,6 +552,34 @@ Gets <a href="#-steamgriddbhero">SteamGridDbHero</a> array for specified game by
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 *System.ArgumentException:* When more than one platform selected
+
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetHeroesForGameAsync(game, nsfw, humorous, styles, dimensions, formats, types)
+
+Gets <a href="#steamgriddbhero">SteamGridDbHero</a> array for specified game with specified filters
+
+| Name | Description |
+| ---- | ----------- |
+| game | *craftersmine.SteamGridDBNet.SteamGridDbGame*<br><a href="#-steamgriddbgame">SteamGridDbGame</a> object for game data |
+| nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
+| humorous | *System.Boolean*<br>Include humorous results, default  |
+| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#steamgriddbstyles.allheroes">SteamGridDbStyles.AllHeroes</a> |
+| dimensions | *craftersmine.SteamGridDBNet.SteamGridDbDimensions*<br>Bitmask for dimensions filter. Allowed values see in <a href="#-steamgriddbdimensions.allheroes">SteamGridDbDimensions.AllHeroes</a> |
+| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.all">SteamGridDbFormats.All</a> |
+| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#-steamgriddbtypes.all">SteamGridDbTypes.All</a> |
+
+#### Returns
+
+<a href="#steamgriddbgrid">SteamGridDbGrid</a> array of results
+
+*Exceptions.SteamGridDbNotFoundException:* When item is not found on server
+
+*Exceptions.SteamGridDbUnauthorizedException:* When your API key is invalid, not set, or you've reset it on API preferences page and use old one
+
+*Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
+
+*Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetIconsByGameIdAsync(gameId, nsfw, humorous, styles, formats, types)
 
@@ -553,6 +638,33 @@ Gets <a href="#-steamgriddbicon">SteamGridDbIcon</a> array for specified game by
 
 *System.ArgumentException:* When more than one platform selected
 
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetIconsForGameAsync(game, nsfw, humorous, styles, formats, types)
+
+Gets <a href="#-steamgriddbicon">SteamGridDbIcon</a> array for specified game with specified filters
+
+| Name | Description |
+| ---- | ----------- |
+| game | *craftersmine.SteamGridDBNet.SteamGridDbGame*<br><a href="#-steamgriddbgame">SteamGridDbGame</a> object for game data |
+| nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
+| humorous | *System.Boolean*<br>Include humorous results, default  |
+| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#steamgriddbstyles.allicons">SteamGridDbStyles.AllIcons</a> |
+| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#steamgriddbformats.allicons">SteamGridDbFormats.AllIcons</a> |
+| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#steamgriddbtypes.all">SteamGridDbTypes.All</a> |
+
+#### Returns
+
+<a href="#steamgriddbgrid">SteamGridDbGrid</a> array of results
+
+*Exceptions.SteamGridDbNotFoundException:* When item is not found on server
+
+*Exceptions.SteamGridDbUnauthorizedException:* When your API key is invalid, not set, or you've reset it on API preferences page and use old one
+
+*Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
+
+*Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbException:* When unknown exception occurred in request
+
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetLogosByGameIdAsync(gameId, nsfw, humorous, styles, formats, types)
 
 Gets <a href="#-steamgriddblogo">SteamGridDbLogo</a> array for specified game with specified filters
@@ -610,6 +722,33 @@ Gets <a href="#-steamgriddblogo">SteamGridDbLogo</a> array for specified game by
 
 *System.ArgumentException:* When more than one platform selected
 
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetLogosForGameAsync(game, nsfw, humorous, styles, formats, types)
+
+Gets <a href="#steamgriddblogo">SteamGridDbLogo</a> array for specified game with specified filters
+
+| Name | Description |
+| ---- | ----------- |
+| game | *craftersmine.SteamGridDBNet.SteamGridDbGame*<br><a href="#-steamgriddbgame">SteamGridDbGame</a> object for game data |
+| nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
+| humorous | *System.Boolean*<br>Include humorous results, default  |
+| styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-steamgriddbstyles.alllogos">SteamGridDbStyles.AllLogos</a> |
+| formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.all">SteamGridDbFormats.All</a> |
+| types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#-steamgriddbtypes.all">SteamGridDbTypes.All</a> |
+
+#### Returns
+
+<a href="#steamgriddbgrid">SteamGridDbGrid</a> array of results
+
+*Exceptions.SteamGridDbNotFoundException:* When item is not found on server
+
+*Exceptions.SteamGridDbUnauthorizedException:* When your API key is invalid, not set, or you've reset it on API preferences page and use old one
+
+*Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
+
+*Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbException:* When unknown exception occurred in request
+
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) SearchForGamesAsync(searchTerm)
 
 Searches for <a href="#-steamgriddbgame">SteamGridDbGame</a> object array by specified search term
@@ -632,6 +771,36 @@ Array of <a href="#-steamgriddbgame">SteamGridDbGame</a> objects, otherwise empt
 
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadGridAsync(game, imageStream, style)
+
+Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="#steamgriddbgrid">SteamGridDbGrid</a> to SteamGridDB
+
+| Name | Description |
+| ---- | ----------- |
+| game | *craftersmine.SteamGridDBNet.SteamGridDbGame*<br><a href="#steamgriddbgame">SteamGridDbGame</a> object for game data |
+| imageStream | *System.IO.Stream*<br><a href="#system.io.stream">System.IO.Stream</a> of data, that represents an image. Must contain data following MIME types: image/png, image/jpeg |
+| style | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Style of Grid image for filters |
+
+#### Returns
+
+ if image uploaded correctly, otherwise  or exception will be thrown
+
+*Exceptions.SteamGridDbNotFoundException:* When item is not found on server
+
+*Exceptions.SteamGridDbUnauthorizedException:* When your API key is invalid, not set, or you've reset it on API preferences page and use old one
+
+*Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
+
+*Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbException:* When unknown exception occurred in request
+
+*System.ArgumentException:* When more then one style selected
+
+*System.ArgumentOutOfRangeException:* When stream is empty or has length of 0
+
+*Exceptions.InvalidMimeTypeException:* When data in stream doesn't represent correct MIME type
+
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadGridAsync(gameId, imageStream, style)
 
 Uploads image from <a href="https://docs.microsoft.com/en-us/dotnet/api/system.io.stream?view=net-6.0">System.IO.Stream</a> as <a href="#steamgriddbgrid">SteamGridDbGrid</a> to SteamGridDB
@@ -640,6 +809,36 @@ Uploads image from <a href="https://docs.microsoft.com/en-us/dotnet/api/system.i
 | ---- | ----------- |
 | gameId | *System.Int32*<br>SteamGridDB Game ID |
 | imageStream | *System.IO.Stream*<br><a href="https://docs.microsoft.com/en-us/dotnet/api/system.io.stream?view=net-6.0">System.IO.Stream</a> of data, that represents an image. Must contain data following MIME types: image/png, image/jpeg |
+| style | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Style of Grid image for filters |
+
+#### Returns
+
+ if image uploaded correctly, otherwise  or exception will be thrown
+
+*Exceptions.SteamGridDbNotFoundException:* When item is not found on server
+
+*Exceptions.SteamGridDbUnauthorizedException:* When your API key is invalid, not set, or you've reset it on API preferences page and use old one
+
+*Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
+
+*Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbException:* When unknown exception occurred in request
+
+*System.ArgumentException:* When more then one style selected
+
+*System.ArgumentOutOfRangeException:* When stream is empty or has length of 0
+
+*Exceptions.InvalidMimeTypeException:* When data in stream doesn't represent correct MIME type
+
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadGridFromFileAsync(game, filePath, style)
+
+Uploads image from file as <a href="#-steamgriddbgrid">SteamGridDbGrid</a> to SteamGridDB
+
+| Name | Description |
+| ---- | ----------- |
+| game | *craftersmine.SteamGridDBNet.SteamGridDbGame*<br><a href="#-steamgriddbgame">SteamGridDbGame</a> object for game data |
+| filePath | *System.String*<br>Full path to the file that represents an image. Must contain data following MIME types: image/png, image/jpeg |
 | style | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Style of Grid image for filters |
 
 #### Returns
@@ -692,6 +891,36 @@ Uploads image from file as <a href="#-steamgriddbgrid">SteamGridDbGrid</a> to St
 
 *Exceptions.InvalidMimeTypeException:* When data in stream doesn't represent correct MIME type
 
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadHeroAsync(game, imageStream, style)
+
+Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="#steamgriddbhero">SteamGridDbHero</a> to SteamGridDB
+
+| Name | Description |
+| ---- | ----------- |
+| game | *craftersmine.SteamGridDBNet.SteamGridDbGame*<br><a href="#steamgriddbgame">SteamGridDbGame</a> object for game data |
+| imageStream | *System.IO.Stream*<br><a href="#system.io.stream">System.IO.Stream</a> of data, that represents an image. Must contain data following MIME types: image/png, image/jpeg |
+| style | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Style of Hero image for filters |
+
+#### Returns
+
+ if image uploaded correctly, otherwise  or exception will be thrown
+
+*Exceptions.SteamGridDbNotFoundException:* When item is not found on server
+
+*Exceptions.SteamGridDbUnauthorizedException:* When your API key is invalid, not set, or you've reset it on API preferences page and use old one
+
+*Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
+
+*Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbException:* When unknown exception occurred in request
+
+*System.ArgumentException:* When more then one style selected
+
+*System.ArgumentOutOfRangeException:* When stream is empty or has length of 0
+
+*Exceptions.InvalidMimeTypeException:* When data in stream doesn't represent correct MIME type
+
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadHeroAsync(gameId, imageStream, style)
 
 Uploads image from <a href="https://docs.microsoft.com/en-us/dotnet/api/system.io.stream?view=net-6.0">System.IO.Stream</a> as <a href="#-steamgriddbhero">SteamGridDbHero</a> to SteamGridDB
@@ -700,6 +929,36 @@ Uploads image from <a href="https://docs.microsoft.com/en-us/dotnet/api/system.i
 | ---- | ----------- |
 | gameId | *System.Int32*<br>SteamGridDB Game ID |
 | imageStream | *System.IO.Stream*<br><a href="https://docs.microsoft.com/en-us/dotnet/api/system.io.stream?view=net-6.0">System.IO.Stream</a> of data, that represents an image. Must contain data following MIME types: image/png, image/jpeg |
+| style | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Style of Hero image for filters |
+
+#### Returns
+
+ if image uploaded correctly, otherwise  or exception will be thrown
+
+*Exceptions.SteamGridDbNotFoundException:* When item is not found on server
+
+*Exceptions.SteamGridDbUnauthorizedException:* When your API key is invalid, not set, or you've reset it on API preferences page and use old one
+
+*Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
+
+*Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbException:* When unknown exception occurred in request
+
+*System.ArgumentException:* When more then one style selected
+
+*System.ArgumentOutOfRangeException:* When stream is empty or has length of 0
+
+*Exceptions.InvalidMimeTypeException:* When data in stream doesn't represent correct MIME type
+
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadHeroFromFileAsync(game, filePath, style)
+
+Uploads image from file as <a href="#-steamgriddbhero">SteamGridDbHero</a> to SteamGridDB
+
+| Name | Description |
+| ---- | ----------- |
+| game | *craftersmine.SteamGridDBNet.SteamGridDbGame*<br><a href="#-steamgriddbgame">SteamGridDbGame</a> object for game data |
+| filePath | *System.String*<br>Full path to the file that represents an image. Must contain data following MIME types: image/png, image/jpeg |
 | style | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Style of Hero image for filters |
 
 #### Returns
@@ -747,6 +1006,62 @@ Uploads image from file as <a href="#-steamgriddbhero">SteamGridDbHero</a> to St
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 *System.ArgumentException:* When more then one style selected
+
+*System.ArgumentOutOfRangeException:* When stream is empty or has length of 0
+
+*Exceptions.InvalidMimeTypeException:* When data in stream doesn't represent correct MIME type
+
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadIconAsync(game, imageStream, style)
+
+Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="#-steamgriddbicon">SteamGridDbIcon</a> to SteamGridDB
+
+| Name | Description |
+| ---- | ----------- |
+| game | *craftersmine.SteamGridDBNet.SteamGridDbGame*<br><a href="#-steamgriddbgame">SteamGridDbGame</a> object for game data |
+| imageStream | *System.IO.Stream*<br><a href="#system.io.stream">System.IO.Stream</a> of data, that represents an image. Must contain data following MIME types: image/png, image/vnd.microsoft.icon (.ico file) |
+| style | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Style of Icon image for filters |
+
+#### Returns
+
+ if image uploaded correctly, otherwise  or exception will be thrown
+
+*Exceptions.SteamGridDbNotFoundException:* When item is not found on server
+
+*Exceptions.SteamGridDbUnauthorizedException:* When your API key is invalid, not set, or you've reset it on API preferences page and use old one
+
+*Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
+
+*Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbException:* When unknown exception occurred in request
+
+*System.ArgumentOutOfRangeException:* When stream is empty or has length of 0
+
+*Exceptions.InvalidMimeTypeException:* When data in stream doesn't represent correct MIME type
+
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadIconFromFileAsync(game, filePath, style)
+
+Uploads image from file as <a href="#-steamgriddbgrid">SteamGridDbGrid</a> to SteamGridDB
+
+| Name | Description |
+| ---- | ----------- |
+| game | *craftersmine.SteamGridDBNet.SteamGridDbGame*<br><a href="#-steamgriddbgame">SteamGridDbGame</a> object for game data |
+| filePath | *System.String*<br>Full path to the file that represents an image. Must contain data following MIME types: image/png, image/vnd.microsoft.icon (.ico file) |
+| style | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Style of Hero image for filters |
+
+#### Returns
+
+ if image uploaded correctly, otherwise  or exception will be thrown
+
+*Exceptions.SteamGridDbNotFoundException:* When item is not found on server
+
+*Exceptions.SteamGridDbUnauthorizedException:* When your API key is invalid, not set, or you've reset it on API preferences page and use old one
+
+*Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
+
+*Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 *System.ArgumentOutOfRangeException:* When stream is empty or has length of 0
 
@@ -808,6 +1123,34 @@ Uploads image from file as <a href="#-steamgriddbgrid">SteamGridDbGrid</a> to St
 
 *Exceptions.InvalidMimeTypeException:* When data in stream doesn't represent correct MIME type
 
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadLogoAsync(game, imageStream, style)
+
+Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="#-steamgriddblogo">SteamGridDbLogo</a> to SteamGridDB
+
+| Name | Description |
+| ---- | ----------- |
+| game | *craftersmine.SteamGridDBNet.SteamGridDbGame*<br><a href="#-steamgriddbgame">SteamGridDbGame</a> object for game data |
+| imageStream | *System.IO.Stream*<br><a href="#system.io.stream">System.IO.Stream</a> of data, that represents an image. Must contain data following MIME types: image/png |
+| style | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Style of Hero image for filters |
+
+#### Returns
+
+ if image uploaded correctly, otherwise  or exception will be thrown
+
+*Exceptions.SteamGridDbNotFoundException:* When item is not found on server
+
+*Exceptions.SteamGridDbUnauthorizedException:* When your API key is invalid, not set, or you've reset it on API preferences page and use old one
+
+*Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
+
+*Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbException:* When unknown exception occurred in request
+
+*System.ArgumentOutOfRangeException:* When stream is empty or has length of 0
+
+*Exceptions.InvalidMimeTypeException:* When data in stream doesn't represent correct MIME type
+
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadLogoAsync(gameId, imageStream, style)
 
 Uploads image from <a href="https://docs.microsoft.com/en-us/dotnet/api/system.io.stream?view=net-6.0">System.IO.Stream</a> as <a href="#-steamgriddblogo">SteamGridDbLogo</a> to SteamGridDB
@@ -817,6 +1160,34 @@ Uploads image from <a href="https://docs.microsoft.com/en-us/dotnet/api/system.i
 | gameId | *System.Int32*<br>SteamGridDB Game ID |
 | imageStream | *System.IO.Stream*<br><a href="https://docs.microsoft.com/en-us/dotnet/api/system.io.stream?view=net-6.0">System.IO.Stream</a> of data, that represents an image. Must contain data following MIME types: image/png |
 | style | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Style of Logo image for filters |
+
+#### Returns
+
+ if image uploaded correctly, otherwise  or exception will be thrown
+
+*Exceptions.SteamGridDbNotFoundException:* When item is not found on server
+
+*Exceptions.SteamGridDbUnauthorizedException:* When your API key is invalid, not set, or you've reset it on API preferences page and use old one
+
+*Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
+
+*Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbException:* When unknown exception occurred in request
+
+*System.ArgumentOutOfRangeException:* When stream is empty or has length of 0
+
+*Exceptions.InvalidMimeTypeException:* When data in stream doesn't represent correct MIME type
+
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) UploadLogoFromFileAsync(game, filePath, style)
+
+Uploads image from file as <a href="#-steamgriddblogo">SteamGridDbLogo</a> to SteamGridDB
+
+| Name | Description |
+| ---- | ----------- |
+| game | *craftersmine.SteamGridDBNet.SteamGridDbGame*<br><a href="#-steamgriddbgame">SteamGridDbGame</a> object for game data |
+| filePath | *System.String*<br>Full path to the file that represents an image. Must contain data following MIME types: image/png |
+| style | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Style of Hero image for filters |
 
 #### Returns
 
@@ -995,6 +1366,82 @@ Gets a number of upvotes for item. No official documentation
 ### ![Property_16x](https://user-images.githubusercontent.com/11241645/179906670-b0b09934-90e5-49a0-b436-1d6b28400a29.svg) Width
 
 Gets an item image width
+
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) DeleteFromServerAsync
+
+Deletes item from server
+
+#### Returns
+
+ if item is deleted from server, otherwise 
+
+*Exceptions.SteamGridDbNotFoundException:* When item is not found on server
+
+*Exceptions.SteamGridDbUnauthorizedException:* When your API key is invalid, not set, or you've reset it on API preferences page and use old one
+
+*Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
+
+*Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbException:* When unknown exception occurred in request
+
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) DownloadThumbnailToFileAsync(filePath)
+
+Downloads thumbnail image to specified file
+
+| Name | Description |
+| ---- | ----------- |
+| filePath | *System.String*<br>Full path of file to download |
+
+*System.UnauthorizedAccessException:* When access to file is forbidden
+
+*System.ArgumentException:* When path is empty, null, has only whitespaces or has invalid characters
+
+*System.ArgumentNullException:* When path is empty, null or has only whitespaces
+
+*System.IO.PathTooLongException:* When specified path is too long
+
+*System.IO.DirectoryNotFoundException:* When file directory or part of path not found or invalid
+
+*System.NotSupportedException:* When path format has invalid format
+
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) DownloadToFileAsync(filePath)
+
+Downloads full image to specified file
+
+| Name | Description |
+| ---- | ----------- |
+| filePath | *System.String*<br>Full path of file to download |
+
+*System.UnauthorizedAccessException:* When access to file is forbidden
+
+*System.ArgumentException:* When path is empty, null, has only whitespaces or has invalid characters
+
+*System.ArgumentNullException:* When path is empty, null or has only whitespaces
+
+*System.IO.PathTooLongException:* When specified path is too long
+
+*System.IO.DirectoryNotFoundException:* When file directory or part of path not found or invalid
+
+*System.NotSupportedException:* When path format has invalid format
+
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetImageAsStreamAsync(thumbnail)
+
+Gets an image data as stream from server
+
+| Name | Description |
+| ---- | ----------- |
+| thumbnail | *System.Boolean*<br>Download full image or thumbnail. If , thumbnail image will be returned as stream, otherwise full image |
+
+#### Returns
+
+  Image data as Stream
+
+*Exceptions.SteamGridDbException:* When unknown exception occurred
+
+*Exceptions.SteamGridDbImageException:* When error occurred while downloading image
+
+*System.ArgumentNullException:* When image URL is null
 
 ---
 
