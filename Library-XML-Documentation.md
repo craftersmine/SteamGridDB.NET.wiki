@@ -46,7 +46,7 @@ ExceptionType</a></td>
 </tr>
 <tr>
 <td><a href="#-steamgriddbtypes"><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/> SteamGridDbTypes</a></td>
-<td><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/> <a href="#-steamgriddbimageexception">SteamGridDbImageException</a></td>
+<td><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> <a href="#-steamgriddbimageexception">SteamGridDbImageException</a></td>
 </tr>
 </tbody>
 </table>
