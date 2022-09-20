@@ -18,11 +18,11 @@ From now you can call any methods
 ## SteamGridDB Games
 To get SteamGridDB game info use `GetGameByIdAsync()` method. It will return `SteamGridDbGame` object that will contain game info. You can get SteamGridDB game ID by performing [search](#steamgriddb-search).
 ```csharp
-SteamGridDbGame? game = sgdb.GetGameByIdAsync(int gameId);
+SteamGridDbGame? game = await sgdb.GetGameByIdAsync(int gameId);
 ```
 Also you can get `SteamGridDbGame` by Steam AppID using `GetGameBySteamIdAsync()` method.
 ```csharp
-SteamGridDbGame? game = sgdb.GetGameBySteamIdAsync(int steamAppId);
+SteamGridDbGame? game = await sgdb.GetGameBySteamIdAsync(int steamAppId);
 ```
 
 ## Getting SteamGridDB Items
@@ -30,12 +30,12 @@ To get SteamGridDB items (like grids, heroes, icons and logos) for specific game
 
 To get Grids by SteamGridDB Game ID, use `GetGridsByGameIdAsync()` method
 ```csharp
-SteamGridDbGrid[]? grids = sgdb.GetGridsByGameIdAsync(int gameId);
+SteamGridDbGrid[]? grids = await sgdb.GetGridsByGameIdAsync(int gameId);
 ```
 
 To get Grids by Platform specific AppID, use `GetGridsByPlatformGameIdAsync()` method
 ```csharp
-SteamGridDbGrid[]? grids = sgdb.GetGridsByPlatformGameIdAsync(SteamGridDbGamePlatform platform, int plaformGameId);
+SteamGridDbGrid[]? grids = await sgdb.GetGridsByPlatformGameIdAsync(SteamGridDbGamePlatform platform, int plaformGameId);
 ```
 
 #### If you want to get something else, instead of Grids, use 
@@ -63,8 +63,8 @@ These methods also only accept SteamGridDB Game ID's
 
 `UploadGridFromFileAsync()` method works just as methods above, but instead of `Stream`, it requires string with full path to image file
 ```csharp
-bool success = sgdb.UploadGridAsync(int gameId, Stream data, SteamGridDbStyle style);
-bool success = sgdb.UploadGridFromFileAsync(int gameId, string filePath, SteamGridDbStyle style);
+bool success = await sgdb.UploadGridAsync(int gameId, Stream data, SteamGridDbStyle style);
+bool success = await sgdb.UploadGridFromFileAsync(int gameId, string filePath, SteamGridDbStyle style);
 ```
 
 To see what filetypes certain method accept, please refer to [[XML documentation|Library-XML-Documentation]]
@@ -76,12 +76,12 @@ To remove items from SteamGridDB, use `DeleteGridsAsync()` or `DeleteGridAsync()
 
 These methods return `true` if item was deleted and `false` or throws an exception when failed.
 ```csharp
-bool success = sgdb.DeleteGridsAsync(params int[] itemIds);
-bool success = sgdb.DeleteGridAsync(int itemId);
+bool success = await sgdb.DeleteGridsAsync(params int[] itemIds);
+bool success = await sgdb.DeleteGridAsync(int itemId);
 ```
 
 ## SteamGridDB Search
 You can perform search using `SearchForGamesAsync()` method. This method accept one string with search term and returns `SteamGridDbGame` array. SteamGridDB API automatically resolve any games that contains substrings in names from search term.
 ```csharp
-SteamGridDbGame[]? games = sgdb.SearchForGamesAsync(string searchTerm);
+SteamGridDbGame[]? games = await sgdb.SearchForGamesAsync(string searchTerm);
 ```
