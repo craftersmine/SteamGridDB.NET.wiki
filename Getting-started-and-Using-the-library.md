@@ -85,3 +85,16 @@ You can perform search using `SearchForGamesAsync()` method. This method accept 
 ```csharp
 SteamGridDbGame[]? games = await sgdb.SearchForGamesAsync(string searchTerm);
 ```
+
+## Handling exceptions
+Every SteamGridDB.NET method can throw an exception that inherited from `[SteamGridDbException](https://github.com/craftersmine/SteamGridDB.NET/wiki/Library-XML-Documentation#-steamgriddbexception)`.
+`[SteamGridDbException](https://github.com/craftersmine/SteamGridDB.NET/wiki/Library-XML-Documentation#-steamgriddbexception)` is a base exception type that represents a generic error while accessing SteamGridDB API.
+
+There is also several exception that occur when specific error occurs:
+* `[SteamGridDbBadRequestException](https://github.com/craftersmine/SteamGridDB.NET/wiki/Library-XML-Documentation#-steamgriddbbadrequestexception)` - This occurs when request to server is generated incorrectly, most of the time it says about issue with API or library bug.
+* `[SteamGridDbUnauthorizedException](https://github.com/craftersmine/SteamGridDB.NET/wiki/Library-XML-Documentation#-steamgriddbunauthorizedexception)` - This occurs when API key is missing, invalid or expired.
+* `[SteamGridDbNotFoundException](https://github.com/craftersmine/SteamGridDB.NET/wiki/Library-XML-Documentation#-steamgriddbnotfoundexception)` - This occurs when object is not found with specified parameters.
+* `[SteamGridDbForbiddenException](https://github.com/craftersmine/SteamGridDB.NET/wiki/Library-XML-Documentation#-steamgriddbforbiddenexception)` - This occurs most of the time when trying to delete object that doesn't owned by user of which API key is provided.
+* `[SteamGridDbImageException](https://github.com/craftersmine/SteamGridDB.NET/wiki/Library-XML-Documentation#-steamgriddbimageexception)` - This occurs when something went wrong when accessing image data stream.
+
+These exceptions can be used to correctly implement logic for errors when accessing API.  
