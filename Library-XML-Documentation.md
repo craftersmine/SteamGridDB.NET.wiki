@@ -48,6 +48,10 @@ ExceptionType</a></td>
 <td><a href="#-steamgriddbtypes"><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/> SteamGridDbTypes</a></td>
 <td><img src="https://user-images.githubusercontent.com/11241645/179904756-6f885893-1bee-4e6f-bdbf-065ea753b392.svg"/> <a href="#-steamgriddbimageexception">SteamGridDbImageException</a></td>
 </tr>
+<tr>
+<td><a href="#-steamgriddbtypes"><img src="https://user-images.githubusercontent.com/11241645/179904224-36b2a139-7f76-4009-bb48-a6e1cef367f2.svg"/> SteamGridDbTags</a></td>
+<td></td>
+</tr>
 </tbody>
 </table>
 
@@ -203,6 +207,8 @@ Removes single <a href="#-steamgriddbgrid">SteamGridDbGrid</a> with specified ID
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) DeleteGridsAsync(gridIds)
@@ -224,6 +230,8 @@ Removes <a href="#steamgriddbgrid">SteamGridDbGrid</a> with specified IDs from s
 *Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
 
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
@@ -247,6 +255,8 @@ Removes single <a href="#-steamgriddbhero">SteamGridDbHero</a> with specified ID
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) DeleteHeroesAsync(heroIds)
@@ -268,6 +278,8 @@ Removes <a href="#-steamgriddbhero">SteamGridDbHero</a> with specified IDs from 
 *Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
 
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
@@ -291,6 +303,8 @@ Removes single <a href="#-steamgriddbicon">SteamGridDbIcon</a> with specified ID
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) DeleteIconsAsync(iconIds)
@@ -312,6 +326,8 @@ Removes <a href="#-steamgriddbicon">SteamGridDbIcon</a> with specified IDs from 
 *Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
 
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
@@ -335,6 +351,8 @@ Removes single <a href="#-steamgriddblogo">SteamGridDbLogo</a> with specified ID
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) DeleteLogosAsync(logoIds)
@@ -356,6 +374,8 @@ Removes <a href="#-steamgriddblogo">SteamGridDbLogo</a> with specified IDs from 
 *Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
 
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
@@ -383,6 +403,8 @@ Game information <a href="#-steamgriddbgame">SteamGridDbGame</a> object if succe
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 ### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetGameBySteamIdAsync(steamId)
@@ -405,9 +427,11 @@ Game information <a href="#-steamgriddbgame">SteamGridDbGame</a> object if succe
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
-### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetGridsByGameIdAsync(gameId, nsfw, humorous, styles, dimensions, formats, types)
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetGridsByGameIdAsync(gameId, nsfw, humorous, epilepsy, page, tags, styles, dimensions, formats, types)
 
 Gets <a href="#-steamgriddbgrid">SteamGridDbGrid</a> array for specified game with specified filters
 
@@ -416,6 +440,9 @@ Gets <a href="#-steamgriddbgrid">SteamGridDbGrid</a> array for specified game wi
 | gameId | *System.Int32*<br>SteamGridDB game ID of game |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
+| epilepsy | *System.Boolean*<br>Include content that can cause epilepsy  |
+| page | *System.Int32*<br> Page index to request data | 
+| tags | *craftersmine.SteamGridDBNet.SteamGridDbTags*<br>Bitmask for tags filter. |
 | styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-steamgriddbstyles.allgrids">SteamGridDbStyles.AllGrids</a> |
 | dimensions | *craftersmine.SteamGridDBNet.SteamGridDbDimensions*<br>Bitmask for dimensions filter. Allowed values see in <a href="#-steamgriddbdimensions.allgrids">SteamGridDbDimensions.AllGrids</a> |
 | formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.all">SteamGridDbFormats.All</a> |
@@ -433,9 +460,11 @@ Gets <a href="#-steamgriddbgrid">SteamGridDbGrid</a> array for specified game wi
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
-### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetGridsByPlatformGameIdAsync(platform, platformGameId, nsfw, humorous, styles, dimensions, formats, types)
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetGridsByPlatformGameIdAsync(platform, platformGameId, nsfw, humorous, epilepsy, page, tags, styles, dimensions, formats, types)
 
 Gets <a href="#-steamgriddbgrid">SteamGridDbGrid</a> array for specified game by selected platform and platform specific Game ID (like Steam App ID) with specified filters
 
@@ -445,6 +474,9 @@ Gets <a href="#-steamgriddbgrid">SteamGridDbGrid</a> array for specified game by
 | platformGameId | *System.Int32*<br>Platform specific game ID of game |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
+| epilepsy | *System.Boolean*<br>Include content that can cause epilepsy  |
+| page | *System.Int32*<br> Page index to request data | 
+| tags | *craftersmine.SteamGridDBNet.SteamGridDbTags*<br>Bitmask for tags filter. |
 | styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-steamgriddbstyles.allgrids">SteamGridDbStyles.AllGrids</a> |
 | dimensions | *craftersmine.SteamGridDBNet.SteamGridDbDimensions*<br>Bitmask for dimensions filter. Allowed values see in <a href="#-steamgriddbdimensions.allgrids">SteamGridDbDimensions.AllGrids</a> |
 | formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.all">SteamGridDbFormats.All</a> |
@@ -462,11 +494,13 @@ Gets <a href="#-steamgriddbgrid">SteamGridDbGrid</a> array for specified game by
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 *System.ArgumentException:* When more than one platform selected
 
-### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetGridsForGameAsync(game, nsfw, humorous, styles, dimensions, formats, types)
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetGridsForGameAsync(game, nsfw, humorous, epilepsy, page, tags, styles, dimensions, formats, types)
 
 Gets <a href="#-steamgriddbgrid">SteamGridDbGrid</a> array for specified game with specified filters
 
@@ -475,6 +509,9 @@ Gets <a href="#-steamgriddbgrid">SteamGridDbGrid</a> array for specified game wi
 | game | *craftersmine.SteamGridDBNet.SteamGridDbGame*<br><a href="#-steamgriddbgame">SteamGridDbGame</a> object for game data |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
+| epilepsy | *System.Boolean*<br>Include content that can cause epilepsy  |
+| page | *System.Int32*<br> Page index to request data | 
+| tags | *craftersmine.SteamGridDBNet.SteamGridDbTags*<br>Bitmask for tags filter. |
 | styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-allgrids">SteamGridDbStyles.AllGrids</a> |
 | dimensions | *craftersmine.SteamGridDBNet.SteamGridDbDimensions*<br>Bitmask for dimensions filter. Allowed values see in <a href="#-allgrids">SteamGridDbDimensions.AllGrids</a> |
 | formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-all">SteamGridDbFormats.All</a> |
@@ -492,9 +529,11 @@ Gets <a href="#-steamgriddbgrid">SteamGridDbGrid</a> array for specified game wi
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
-### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetHeroesByGameIdAsync(gameId, nsfw, humorous, styles, dimensions, formats, types)
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetHeroesByGameIdAsync(gameId, nsfw, humorous, epilepsy, page, tags, styles, dimensions, formats, types)
 
 Gets <a href="#-steamgriddbhero">SteamGridDbHero</a> array for specified game with specified filters
 
@@ -503,6 +542,9 @@ Gets <a href="#-steamgriddbhero">SteamGridDbHero</a> array for specified game wi
 | gameId | *System.Int32*<br>SteamGridDB game ID of game |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
+| epilepsy | *System.Boolean*<br>Include content that can cause epilepsy  |
+| page | *System.Int32*<br> Page index to request data | 
+| tags | *craftersmine.SteamGridDBNet.SteamGridDbTags*<br>Bitmask for tags filter. |
 | styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-steamgriddbstyles.allheroes">SteamGridDbStyles.AllHeroes</a> |
 | dimensions | *craftersmine.SteamGridDBNet.SteamGridDbDimensions*<br>Bitmask for dimensions filter. Allowed values see in <a href="#-steamgriddbdimensions.allheroes">SteamGridDbDimensions.AllHeroes</a> |
 | formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.all">SteamGridDbFormats.All</a> |
@@ -520,9 +562,11 @@ Gets <a href="#-steamgriddbhero">SteamGridDbHero</a> array for specified game wi
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
-### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetHeroesByPlatformGameIdAsync(platform, platformGameId, nsfw, humorous, styles, dimensions, formats, types)
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetHeroesByPlatformGameIdAsync(platform, platformGameId, nsfw, humorous, epilepsy, page, tags, styles, dimensions, formats, types)
 
 Gets <a href="#-steamgriddbhero">SteamGridDbHero</a> array for specified game by selected platform and platform specific Game ID (like Steam App ID) with specified filters
 
@@ -532,6 +576,9 @@ Gets <a href="#-steamgriddbhero">SteamGridDbHero</a> array for specified game by
 | platformGameId | *System.Int32*<br>Platform specific game ID of game |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
+| epilepsy | *System.Boolean*<br>Include content that can cause epilepsy  |
+| page | *System.Int32*<br> Page index to request data | 
+| tags | *craftersmine.SteamGridDBNet.SteamGridDbTags*<br>Bitmask for tags filter. |
 | styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-steamgriddbstyles.allheroes">SteamGridDbStyles.AllHeroes</a> |
 | dimensions | *craftersmine.SteamGridDBNet.SteamGridDbDimensions*<br>Bitmask for dimensions filter. Allowed values see in <a href="#-steamgriddbdimensions.allheroes">SteamGridDbDimensions.AllHeroes</a> |
 | formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.all">SteamGridDbFormats.All</a> |
@@ -549,11 +596,13 @@ Gets <a href="#-steamgriddbhero">SteamGridDbHero</a> array for specified game by
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 *System.ArgumentException:* When more than one platform selected
 
-### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetHeroesForGameAsync(game, nsfw, humorous, styles, dimensions, formats, types)
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetHeroesForGameAsync(game, nsfw, humorous, epilepsy, page, tags, styles, dimensions, formats, types)
 
 Gets <a href="#steamgriddbhero">SteamGridDbHero</a> array for specified game with specified filters
 
@@ -562,6 +611,9 @@ Gets <a href="#steamgriddbhero">SteamGridDbHero</a> array for specified game wit
 | game | *craftersmine.SteamGridDBNet.SteamGridDbGame*<br><a href="#-steamgriddbgame">SteamGridDbGame</a> object for game data |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
+| epilepsy | *System.Boolean*<br>Include content that can cause epilepsy  |
+| page | *System.Int32*<br> Page index to request data | 
+| tags | *craftersmine.SteamGridDBNet.SteamGridDbTags*<br>Bitmask for tags filter. |
 | styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#steamgriddbstyles.allheroes">SteamGridDbStyles.AllHeroes</a> |
 | dimensions | *craftersmine.SteamGridDBNet.SteamGridDbDimensions*<br>Bitmask for dimensions filter. Allowed values see in <a href="#-steamgriddbdimensions.allheroes">SteamGridDbDimensions.AllHeroes</a> |
 | formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.all">SteamGridDbFormats.All</a> |
@@ -579,9 +631,11 @@ Gets <a href="#steamgriddbhero">SteamGridDbHero</a> array for specified game wit
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
-### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetIconsByGameIdAsync(gameId, nsfw, humorous, styles, formats, types)
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetIconsByGameIdAsync(gameId, nsfw, humorous, epilepsy, page, tags, styles, formats, types)
 
 Gets <a href="#-steamgriddbicon">SteamGridDbIcon</a> array for specified game with specified filters
 
@@ -590,6 +644,9 @@ Gets <a href="#-steamgriddbicon">SteamGridDbIcon</a> array for specified game wi
 | gameId | *System.Int32*<br>SteamGridDB game ID of game |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
+| epilepsy | *System.Boolean*<br>Include content that can cause epilepsy  |
+| page | *System.Int32*<br> Page index to request data | 
+| tags | *craftersmine.SteamGridDBNet.SteamGridDbTags*<br>Bitmask for tags filter. |
 | styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-steamgriddbstyles.allicons">SteamGridDbStyles.AllIcons</a> |
 | formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.allicons">SteamGridDbFormats.AllIcons</a> |
 | types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="-#steamgriddbtypes.all">SteamGridDbTypes.All</a> |
@@ -606,9 +663,11 @@ Gets <a href="#-steamgriddbicon">SteamGridDbIcon</a> array for specified game wi
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
-### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetIconsByPlatformGameIdAsync(platform, platformGameId, nsfw, humorous, styles, formats, types)
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetIconsByPlatformGameIdAsync(platform, platformGameId, nsfw, humorous, epilepsy, page, tags, styles, formats, types)
 
 Gets <a href="#-steamgriddbicon">SteamGridDbIcon</a> array for specified game by selected platform and platform specific Game ID (like Steam App ID) with specified filters
 
@@ -618,6 +677,9 @@ Gets <a href="#-steamgriddbicon">SteamGridDbIcon</a> array for specified game by
 | platformGameId | *System.Int32*<br>Platform specific game ID of game |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
+| epilepsy | *System.Boolean*<br>Include content that can cause epilepsy  |
+| page | *System.Int32*<br> Page index to request data | 
+| tags | *craftersmine.SteamGridDBNet.SteamGridDbTags*<br>Bitmask for tags filter. |
 | styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-steamgriddbstyles.allicons">SteamGridDbStyles.AllIcons</a> |
 | formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.allicons">SteamGridDbFormats.AllIcons</a> |
 | types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#-steamgriddbtypes.all">SteamGridDbTypes.All</a> |
@@ -634,11 +696,13 @@ Gets <a href="#-steamgriddbicon">SteamGridDbIcon</a> array for specified game by
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 *System.ArgumentException:* When more than one platform selected
 
-### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetIconsForGameAsync(game, nsfw, humorous, styles, formats, types)
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetIconsForGameAsync(game, nsfw, humorous, epilepsy, page, tags, styles, formats, types)
 
 Gets <a href="#-steamgriddbicon">SteamGridDbIcon</a> array for specified game with specified filters
 
@@ -647,6 +711,9 @@ Gets <a href="#-steamgriddbicon">SteamGridDbIcon</a> array for specified game wi
 | game | *craftersmine.SteamGridDBNet.SteamGridDbGame*<br><a href="#-steamgriddbgame">SteamGridDbGame</a> object for game data |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
+| epilepsy | *System.Boolean*<br>Include content that can cause epilepsy  |
+| page | *System.Int32*<br> Page index to request data | 
+| tags | *craftersmine.SteamGridDBNet.SteamGridDbTags*<br>Bitmask for tags filter. |
 | styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#steamgriddbstyles.allicons">SteamGridDbStyles.AllIcons</a> |
 | formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#steamgriddbformats.allicons">SteamGridDbFormats.AllIcons</a> |
 | types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#steamgriddbtypes.all">SteamGridDbTypes.All</a> |
@@ -663,9 +730,11 @@ Gets <a href="#-steamgriddbicon">SteamGridDbIcon</a> array for specified game wi
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
-### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetLogosByGameIdAsync(gameId, nsfw, humorous, styles, formats, types)
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetLogosByGameIdAsync(gameId, nsfw, humorous, epilepsy, page, tags, styles, formats, types)
 
 Gets <a href="#-steamgriddblogo">SteamGridDbLogo</a> array for specified game with specified filters
 
@@ -674,6 +743,9 @@ Gets <a href="#-steamgriddblogo">SteamGridDbLogo</a> array for specified game wi
 | gameId | *System.Int32*<br>SteamGridDB game ID of game |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
+| epilepsy | *System.Boolean*<br>Include content that can cause epilepsy  |
+| page | *System.Int32*<br> Page index to request data | 
+| tags | *craftersmine.SteamGridDBNet.SteamGridDbTags*<br>Bitmask for tags filter. |
 | styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-steamgriddbstyles.alllogos">SteamGridDbStyles.AllLogos</a> |
 | formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.all">SteamGridDbFormats.All</a> |
 | types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#-steamgriddbtypes.all">SteamGridDbTypes.All</a> |
@@ -690,9 +762,11 @@ Gets <a href="#-steamgriddblogo">SteamGridDbLogo</a> array for specified game wi
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
-### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetLogosByPlatformGameIdAsync(platform, platformGameId, nsfw, humorous, styles, formats, types)
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetLogosByPlatformGameIdAsync(platform, platformGameId, nsfw, humorous, epilepsy, page, tags, styles, formats, types)
 
 Gets <a href="#-steamgriddblogo">SteamGridDbLogo</a> array for specified game by selected platform and platform specific Game ID (like Steam App ID) with specified filters
 
@@ -702,6 +776,9 @@ Gets <a href="#-steamgriddblogo">SteamGridDbLogo</a> array for specified game by
 | platformGameId | *System.Int32*<br>Platform specific game ID of game |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
+| epilepsy | *System.Boolean*<br>Include content that can cause epilepsy  |
+| page | *System.Int32*<br> Page index to request data | 
+| tags | *craftersmine.SteamGridDBNet.SteamGridDbTags*<br>Bitmask for tags filter. |
 | styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-steamgriddbstyles.alllogos">SteamGridDbStyles.AllLogos</a> |
 | formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.all">SteamGridDbFormats.All</a> |
 | types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#-steamgriddbtypes.all">SteamGridDbTypes.All</a> |
@@ -718,11 +795,13 @@ Gets <a href="#-steamgriddblogo">SteamGridDbLogo</a> array for specified game by
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 *System.ArgumentException:* When more than one platform selected
 
-### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetLogosForGameAsync(game, nsfw, humorous, styles, formats, types)
+### ![Method_16x](https://user-images.githubusercontent.com/11241645/179907031-c85d9d8f-112e-49e0-bc3b-69fe4cdc6c55.svg) GetLogosForGameAsync(game, nsfw, humorous, epilepsy, page, tags, styles, formats, types)
 
 Gets <a href="#steamgriddblogo">SteamGridDbLogo</a> array for specified game with specified filters
 
@@ -731,6 +810,9 @@ Gets <a href="#steamgriddblogo">SteamGridDbLogo</a> array for specified game wit
 | game | *craftersmine.SteamGridDBNet.SteamGridDbGame*<br><a href="#-steamgriddbgame">SteamGridDbGame</a> object for game data |
 | nsfw | *System.Boolean*<br>Include Non-Suitable-For-Work results, default  |
 | humorous | *System.Boolean*<br>Include humorous results, default  |
+| epilepsy | *System.Boolean*<br>Include content that can cause epilepsy  |
+| page | *System.Int32*<br> Page index to request data | 
+| tags | *craftersmine.SteamGridDBNet.SteamGridDbTags*<br>Bitmask for tags filter. |
 | styles | *craftersmine.SteamGridDBNet.SteamGridDbStyles*<br>Bitmask for styles filter. Allowed values see in <a href="#-steamgriddbstyles.alllogos">SteamGridDbStyles.AllLogos</a> |
 | formats | *craftersmine.SteamGridDBNet.SteamGridDbFormats*<br>Bitmask for formats/mimes filter. Allowed values see in <a href="#-steamgriddbformats.all">SteamGridDbFormats.All</a> |
 | types | *craftersmine.SteamGridDBNet.SteamGridDbTypes*<br>Bitmask for type of image, animated or static. <a href="#-steamgriddbtypes.all">SteamGridDbTypes.All</a> |
@@ -746,6 +828,8 @@ Gets <a href="#steamgriddblogo">SteamGridDbLogo</a> array for specified game wit
 *Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
 
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
@@ -768,6 +852,8 @@ Array of <a href="#-steamgriddbgame">SteamGridDbGame</a> objects, otherwise empt
 *Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
 
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
@@ -792,6 +878,8 @@ Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="
 *Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
 
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
@@ -823,6 +911,8 @@ Uploads image from <a href="https://docs.microsoft.com/en-us/dotnet/api/system.i
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 *System.ArgumentException:* When more then one style selected
@@ -852,6 +942,8 @@ Uploads image from file as <a href="#-steamgriddbgrid">SteamGridDbGrid</a> to St
 *Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
 
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
@@ -883,6 +975,8 @@ Uploads image from file as <a href="#-steamgriddbgrid">SteamGridDbGrid</a> to St
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 *System.ArgumentException:* When more then one style selected
@@ -912,6 +1006,8 @@ Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="
 *Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
 
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
@@ -943,6 +1039,8 @@ Uploads image from <a href="https://docs.microsoft.com/en-us/dotnet/api/system.i
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 *System.ArgumentException:* When more then one style selected
@@ -972,6 +1070,8 @@ Uploads image from file as <a href="#-steamgriddbhero">SteamGridDbHero</a> to St
 *Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
 
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
@@ -1003,6 +1103,8 @@ Uploads image from file as <a href="#-steamgriddbhero">SteamGridDbHero</a> to St
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 *System.ArgumentException:* When more then one style selected
@@ -1033,6 +1135,8 @@ Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 *System.ArgumentOutOfRangeException:* When stream is empty or has length of 0
@@ -1060,6 +1164,8 @@ Uploads image from file as <a href="#-steamgriddbgrid">SteamGridDbGrid</a> to St
 *Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
 
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
@@ -1089,6 +1195,8 @@ Uploads image from <a href="https://docs.microsoft.com/en-us/dotnet/api/system.i
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 *System.ArgumentOutOfRangeException:* When stream is empty or has length of 0
@@ -1116,6 +1224,8 @@ Uploads image from file as <a href="#-steamgriddbgrid">SteamGridDbGrid</a> to St
 *Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
 
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
@@ -1145,6 +1255,8 @@ Uploads image from <a href="#system.io.stream">System.IO.Stream</a> as <a href="
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 *System.ArgumentOutOfRangeException:* When stream is empty or has length of 0
@@ -1172,6 +1284,8 @@ Uploads image from <a href="https://docs.microsoft.com/en-us/dotnet/api/system.i
 *Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
 
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
@@ -1201,6 +1315,8 @@ Uploads image from file as <a href="#-steamgriddblogo">SteamGridDbLogo</a> to St
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
 
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
+
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
 *System.ArgumentOutOfRangeException:* When stream is empty or has length of 0
@@ -1228,6 +1344,8 @@ Uploads image from file as <a href="#-steamgriddblogo">SteamGridDbLogo</a> to St
 *Exceptions.SteamGridDbBadRequestException:* When library makes invalid request to server due to invalid URI generated
 
 *Exceptions.SteamGridDbForbiddenException:* When you don't have permissions to perform action on item, probably because you don't own item
+
+*Exceptions.SteamGridDbRateLimitedException:* When you've been rate limited by the server
 
 *Exceptions.SteamGridDbException:* When unknown exception occurred in request
 
@@ -1692,3 +1810,23 @@ Animated image. APNG or WEBP
 ### ![symbol-constant](https://user-images.githubusercontent.com/11241645/179907671-d8224292-63d3-45f6-97a7-2a6dd8e34c5f.svg) Static
 
 Static image. Simple PNG, JPEG or static WEBP
+
+## ![EnumItem_16x](https://user-images.githubusercontent.com/11241645/179904412-51b4415c-854d-48cd-82e0-fc0cebfd0ea9.svg) SteamGridDbTags
+
+Contains types of tags for objects
+
+### ![symbol-constant](https://user-images.githubusercontent.com/11241645/179907671-d8224292-63d3-45f6-97a7-2a6dd8e34c5f.svg) None
+
+No tags provided
+
+### ![symbol-constant](https://user-images.githubusercontent.com/11241645/179907671-d8224292-63d3-45f6-97a7-2a6dd8e34c5f.svg) Humor
+
+Contains humorous content tag
+
+### ![symbol-constant](https://user-images.githubusercontent.com/11241645/179907671-d8224292-63d3-45f6-97a7-2a6dd8e34c5f.svg) Nsfw
+
+Contains NSFW content tag
+
+### ![symbol-constant](https://user-images.githubusercontent.com/11241645/179907671-d8224292-63d3-45f6-97a7-2a6dd8e34c5f.svg) Epilepsy
+
+Contains epilepsy tag
